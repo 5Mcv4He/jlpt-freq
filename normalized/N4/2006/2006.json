@@ -1,0 +1,46 @@
+{
+  "level": "N4",
+  "year": 2006,
+  "month": null,
+  "files": [
+    {
+      "source": "N4/2006/2006年日语能力考试四级真题+答案.pdf",
+      "method": "text",
+      "char_count": 15981,
+      "labels": [
+        "answers",
+        "exam"
+      ],
+      "sections_found": [
+        "文字・語彙"
+      ],
+      "has_answers": true
+    }
+  ],
+  "exam_sections": {
+    "文字・語彙": "(100点 25分)\n\n注意\n注意\n注意\n注意 Notes\n\n1.「始め」の合図があるまで、この問題用紙を開けないでください。\nDo not open this question booklet before the test begins.\n\n2.この問題用紙を持ち帰ることはできません。\nDo not take this question booklet with you after the test.\n\n3.受験番号と名前を下の欄に、受験票と同じようにはっきりと書いてください。\nWrite your registration number and name clearly in each box below as written\non your test voucher.\n\n4.この問題用紙は、全部で9ページあります。\nThis question booklet has 9 pages.\n\n5.問題には解答番号の①②③...が付いています。解答は、解答用紙にある同\nじ番号の"
+  },
+  "answers": {
+    "文法": {
+      "6": [
+        4,
+        1,
+        2,
+        1,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "listening_script": "",
+  "explanations": ""
+}

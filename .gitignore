@@ -1,0 +1,27 @@
+# Source PDFs (~3GB, not for git) — root-level only
+/N1/
+/N2/
+/N3/
+/N4/
+/N5/
+/N1真题/
+/N2真题/
+/N3真题/
+/N4真题/
+/N5真题/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# System
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Cache / temp
+*.cache.json
+*.tmp

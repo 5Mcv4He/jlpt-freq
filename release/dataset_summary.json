@@ -1,0 +1,3142 @@
+{
+  "dataset_name": "JLPT Historical Exam Corpus",
+  "version": "1.0",
+  "generated_at": "2026-05-03T10:59:19.461762",
+  "overview": {
+    "total_sessions": 158,
+    "total_source_files": 431,
+    "total_text_chars": 10739269,
+    "total_text_mb": 10.74,
+    "sessions_with_answers": 118,
+    "sessions_with_listening": 34,
+    "sessions_with_explanations": 63,
+    "total_answer_problem_groups": 411,
+    "year_range": "1992–2023"
+  },
+  "by_level": {
+    "N1": {
+      "sessions": 28,
+      "source_files": 88,
+      "text_files": 30,
+      "ocr_files": 58,
+      "total_chars": 3041835,
+      "total_mb": 3.04,
+      "sessions_with_answers": 28,
+      "sessions_with_listening": 11,
+      "sessions_with_explanations": 23,
+      "total_answer_groups": 125,
+      "year_range": [
+        2009,
+        2023
+      ],
+      "answer_coverage_pct": 100.0
+    },
+    "N2": {
+      "sessions": 44,
+      "source_files": 131,
+      "text_files": 22,
+      "ocr_files": 109,
+      "total_chars": 4070736,
+      "total_mb": 4.07,
+      "sessions_with_answers": 41,
+      "sessions_with_listening": 5,
+      "sessions_with_explanations": 19,
+      "total_answer_groups": 121,
+      "year_range": [
+        1998,
+        2023
+      ],
+      "answer_coverage_pct": 93.2
+    },
+    "N3": {
+      "sessions": 53,
+      "source_files": 155,
+      "text_files": 66,
+      "ocr_files": 89,
+      "total_chars": 2359953,
+      "total_mb": 2.36,
+      "sessions_with_answers": 37,
+      "sessions_with_listening": 13,
+      "sessions_with_explanations": 15,
+      "total_answer_groups": 128,
+      "year_range": [
+        1992,
+        2023
+      ],
+      "answer_coverage_pct": 69.8
+    },
+    "N4": {
+      "sessions": 23,
+      "source_files": 39,
+      "text_files": 18,
+      "ocr_files": 21,
+      "total_chars": 1085370,
+      "total_mb": 1.09,
+      "sessions_with_answers": 10,
+      "sessions_with_listening": 4,
+      "sessions_with_explanations": 1,
+      "total_answer_groups": 25,
+      "year_range": [
+        1999,
+        2023
+      ],
+      "answer_coverage_pct": 43.5
+    },
+    "N5": {
+      "sessions": 10,
+      "source_files": 18,
+      "text_files": 6,
+      "ocr_files": 12,
+      "total_chars": 181375,
+      "total_mb": 0.18,
+      "sessions_with_answers": 2,
+      "sessions_with_listening": 1,
+      "sessions_with_explanations": 5,
+      "total_answer_groups": 12,
+      "year_range": [
+        2011,
+        2023
+      ],
+      "answer_coverage_pct": 20.0
+    }
+  },
+  "sessions": [
+    {
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 63804
+    },
+    {
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 103228
+    },
+    {
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 56509
+    },
+    {
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 0,
+      "ocr_files": 5,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 71226
+    },
+    {
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 72415
+    },
+    {
+      "level": "N1",
+      "year": 2022,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 2,
+      "ocr_files": 3,
+      "exam_sections": [
+        "読解",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 128222
+    },
+    {
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 15900
+    },
+    {
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 2,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "聴解",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 60592
+    },
+    {
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 1,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "全文",
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 83274
+    },
+    {
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 50647
+    },
+    {
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 1,
+      "ocr_files": 2,
+      "exam_sections": [
+        "全文",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "聴解"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 61644
+    },
+    {
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 1,
+      "ocr_files": 2,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 89678
+    },
+    {
+      "level": "N1",
+      "year": 2009,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法",
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 877404
+    },
+    {
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "file_count": 6,
+      "text_files": 6,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 42171
+    },
+    {
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 134270
+    },
+    {
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 66017
+    },
+    {
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 62667
+    },
+    {
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 1,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "読解",
+        "__flat__",
+        "文字・語彙",
+        "文法",
+        "聴解"
+      ],
+      "answer_problem_groups": 20,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 148875
+    },
+    {
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [
+        "読解",
+        "聴解"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 59959
+    },
+    {
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "file_count": 8,
+      "text_files": 1,
+      "ocr_files": 7,
+      "exam_sections": [
+        "全文",
+        "読解",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__inline__",
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 8,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 178191
+    },
+    {
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 2,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "文字・語彙",
+        "文法",
+        "読解",
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 26,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 41303
+    },
+    {
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 3,
+      "ocr_files": 2,
+      "exam_sections": [
+        "全文",
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 77710
+    },
+    {
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__inline__",
+        "__flat__"
+      ],
+      "answer_problem_groups": 15,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 94715
+    },
+    {
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解",
+        "聴解"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 95652
+    },
+    {
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 68458
+    },
+    {
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 1,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 107580
+    },
+    {
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 48519
+    },
+    {
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 81205
+    },
+    {
+      "level": "N4",
+      "year": 2013,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 102426
+    },
+    {
+      "level": "N4",
+      "year": 2013,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 99212
+    },
+    {
+      "level": "N4",
+      "year": 2014,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "文法"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 106826
+    },
+    {
+      "level": "N4",
+      "year": 2022,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 1420
+    },
+    {
+      "level": "N4",
+      "year": 2023,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 3,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文",
+        "読解",
+        "文字・語彙"
+      ],
+      "answer_sections": [
+        "読解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 7,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 20523
+    },
+    {
+      "level": "N4",
+      "year": 2023,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 6965
+    },
+    {
+      "level": "N4",
+      "year": 2012,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "文法"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 99966
+    },
+    {
+      "level": "N4",
+      "year": 2001,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 13298
+    },
+    {
+      "level": "N4",
+      "year": 2006,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 15981
+    },
+    {
+      "level": "N4",
+      "year": 2007,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "読解",
+        "文字・語彙"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 16814
+    },
+    {
+      "level": "N4",
+      "year": 2000,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 10813
+    },
+    {
+      "level": "N4",
+      "year": 2009,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 7623
+    },
+    {
+      "level": "N4",
+      "year": 2017,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 2,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 9103
+    },
+    {
+      "level": "N4",
+      "year": 2017,
+      "month": null,
+      "file_count": 4,
+      "text_files": 1,
+      "ocr_files": 3,
+      "exam_sections": [
+        "文法",
+        "聴解",
+        "読解",
+        "文字・語彙"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 10756
+    },
+    {
+      "level": "N4",
+      "year": 2021,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 12658
+    },
+    {
+      "level": "N4",
+      "year": 2021,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 2,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 26718
+    },
+    {
+      "level": "N4",
+      "year": 2018,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 109918
+    },
+    {
+      "level": "N4",
+      "year": 2011,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 104065
+    },
+    {
+      "level": "N4",
+      "year": 1999,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 263105
+    },
+    {
+      "level": "N4",
+      "year": 2005,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 17303
+    },
+    {
+      "level": "N4",
+      "year": 2002,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 11619
+    },
+    {
+      "level": "N4",
+      "year": 2003,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 9827
+    },
+    {
+      "level": "N4",
+      "year": 2004,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 8431
+    },
+    {
+      "level": "N3",
+      "year": 2013,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 7,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 88715
+    },
+    {
+      "level": "N3",
+      "year": 2013,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 88312
+    },
+    {
+      "level": "N3",
+      "year": 2013,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 66804
+    },
+    {
+      "level": "N3",
+      "year": 2014,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 7,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 84488
+    },
+    {
+      "level": "N3",
+      "year": 2014,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 84035
+    },
+    {
+      "level": "N3",
+      "year": 2014,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 67893
+    },
+    {
+      "level": "N3",
+      "year": 2022,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 13876
+    },
+    {
+      "level": "N3",
+      "year": 2022,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 1,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 27212
+    },
+    {
+      "level": "N3",
+      "year": 2023,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 26251
+    },
+    {
+      "level": "N3",
+      "year": 2023,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 42481
+    },
+    {
+      "level": "N3",
+      "year": 2015,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 85442
+    },
+    {
+      "level": "N3",
+      "year": 2015,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 34236
+    },
+    {
+      "level": "N3",
+      "year": 2012,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 8,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 89484
+    },
+    {
+      "level": "N3",
+      "year": 2012,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 90018
+    },
+    {
+      "level": "N3",
+      "year": 2012,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 66624
+    },
+    {
+      "level": "N3",
+      "year": 1993,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 16998
+    },
+    {
+      "level": "N3",
+      "year": 1994,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 16204
+    },
+    {
+      "level": "N3",
+      "year": 1995,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 17777
+    },
+    {
+      "level": "N3",
+      "year": 1992,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 15237
+    },
+    {
+      "level": "N3",
+      "year": 2008,
+      "month": null,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 23756
+    },
+    {
+      "level": "N3",
+      "year": 2001,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 14938
+    },
+    {
+      "level": "N3",
+      "year": 2006,
+      "month": null,
+      "file_count": 3,
+      "text_files": 3,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 14324
+    },
+    {
+      "level": "N3",
+      "year": 2007,
+      "month": null,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 27683
+    },
+    {
+      "level": "N3",
+      "year": 2000,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 16063
+    },
+    {
+      "level": "N3",
+      "year": 2009,
+      "month": null,
+      "file_count": 2,
+      "text_files": 2,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 31347
+    },
+    {
+      "level": "N3",
+      "year": 2017,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__",
+        "聴解"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 104188
+    },
+    {
+      "level": "N3",
+      "year": 2017,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 2,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 111135
+    },
+    {
+      "level": "N3",
+      "year": 2017,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 20334
+    },
+    {
+      "level": "N3",
+      "year": 2010,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 3,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文",
+        "文字・語彙",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 27286
+    },
+    {
+      "level": "N3",
+      "year": 2010,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 2,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解",
+        "聴解"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 25313
+    },
+    {
+      "level": "N3",
+      "year": 2010,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 32812
+    },
+    {
+      "level": "N3",
+      "year": 2019,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 35254
+    },
+    {
+      "level": "N3",
+      "year": 2019,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 11318
+    },
+    {
+      "level": "N3",
+      "year": 2021,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "全文",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 48373
+    },
+    {
+      "level": "N3",
+      "year": 2021,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 28524
+    },
+    {
+      "level": "N3",
+      "year": 2020,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 4510
+    },
+    {
+      "level": "N3",
+      "year": 2020,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 9942
+    },
+    {
+      "level": "N3",
+      "year": 2018,
+      "month": 7,
+      "file_count": 5,
+      "text_files": 2,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 60391
+    },
+    {
+      "level": "N3",
+      "year": 2018,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 75300
+    },
+    {
+      "level": "N3",
+      "year": 2011,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 86846
+    },
+    {
+      "level": "N3",
+      "year": 2011,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 8,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 88167
+    },
+    {
+      "level": "N3",
+      "year": 2011,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 64077
+    },
+    {
+      "level": "N3",
+      "year": 2016,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 93639
+    },
+    {
+      "level": "N3",
+      "year": 2016,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 85652
+    },
+    {
+      "level": "N3",
+      "year": 2016,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 74910
+    },
+    {
+      "level": "N3",
+      "year": 1997,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 17026
+    },
+    {
+      "level": "N3",
+      "year": 1999,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 16654
+    },
+    {
+      "level": "N3",
+      "year": 1998,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 16254
+    },
+    {
+      "level": "N3",
+      "year": 1996,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 16820
+    },
+    {
+      "level": "N3",
+      "year": 2005,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 14731
+    },
+    {
+      "level": "N3",
+      "year": 2002,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 15857
+    },
+    {
+      "level": "N3",
+      "year": 2003,
+      "month": null,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 12752
+    },
+    {
+      "level": "N3",
+      "year": 2004,
+      "month": null,
+      "file_count": 4,
+      "text_files": 2,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 11690
+    },
+    {
+      "level": "N2",
+      "year": 2013,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "読解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 141557
+    },
+    {
+      "level": "N2",
+      "year": 2013,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "聴解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 145798
+    },
+    {
+      "level": "N2",
+      "year": 2013,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 79785
+    },
+    {
+      "level": "N2",
+      "year": 2014,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 153432
+    },
+    {
+      "level": "N2",
+      "year": 2014,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 148316
+    },
+    {
+      "level": "N2",
+      "year": 2014,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 86031
+    },
+    {
+      "level": "N2",
+      "year": 2022,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 1,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "全文",
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 64262
+    },
+    {
+      "level": "N2",
+      "year": 2022,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 21771
+    },
+    {
+      "level": "N2",
+      "year": 2023,
+      "month": 7,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "全文",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 39800
+    },
+    {
+      "level": "N2",
+      "year": 2023,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 2,
+      "ocr_files": 2,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "読解",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": true,
+      "has_explanations": false,
+      "total_chars": 80497
+    },
+    {
+      "level": "N2",
+      "year": 2015,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 154055
+    },
+    {
+      "level": "N2",
+      "year": 2015,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 150581
+    },
+    {
+      "level": "N2",
+      "year": 2015,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 86065
+    },
+    {
+      "level": "N2",
+      "year": 2012,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 10,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 145533
+    },
+    {
+      "level": "N2",
+      "year": 2012,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 9,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 143693
+    },
+    {
+      "level": "N2",
+      "year": 2012,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__",
+        "文法"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 80594
+    },
+    {
+      "level": "N2",
+      "year": 2008,
+      "month": null,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 54422
+    },
+    {
+      "level": "N2",
+      "year": 2007,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 29206
+    },
+    {
+      "level": "N2",
+      "year": 2009,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 24482
+    },
+    {
+      "level": "N2",
+      "year": 2009,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文法"
+      ],
+      "answer_problem_groups": 7,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 26156
+    },
+    {
+      "level": "N2",
+      "year": 2017,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 153178
+    },
+    {
+      "level": "N2",
+      "year": 2017,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 158904
+    },
+    {
+      "level": "N2",
+      "year": 2017,
+      "month": null,
+      "file_count": 4,
+      "text_files": 1,
+      "ocr_files": 3,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "読解"
+      ],
+      "answer_problem_groups": 9,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 100841
+    },
+    {
+      "level": "N2",
+      "year": 2010,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 3,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 48595
+    },
+    {
+      "level": "N2",
+      "year": 2010,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 2,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 46714
+    },
+    {
+      "level": "N2",
+      "year": 2010,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__",
+        "読解"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 83835
+    },
+    {
+      "level": "N2",
+      "year": 2019,
+      "month": 7,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "読解",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__",
+        "文法",
+        "読解"
+      ],
+      "answer_problem_groups": 5,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 76808
+    },
+    {
+      "level": "N2",
+      "year": 2019,
+      "month": 12,
+      "file_count": 4,
+      "text_files": 1,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 142027
+    },
+    {
+      "level": "N2",
+      "year": 2021,
+      "month": 7,
+      "file_count": 5,
+      "text_files": 1,
+      "ocr_files": 4,
+      "exam_sections": [
+        "全文",
+        "読解",
+        "文法",
+        "聴解"
+      ],
+      "answer_sections": [
+        "聴解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 123559
+    },
+    {
+      "level": "N2",
+      "year": 2021,
+      "month": 12,
+      "file_count": 2,
+      "text_files": 1,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "聴解"
+      ],
+      "answer_sections": [
+        "読解",
+        "文法"
+      ],
+      "answer_problem_groups": 4,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 36879
+    },
+    {
+      "level": "N2",
+      "year": 2020,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文",
+        "聴解"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 42070
+    },
+    {
+      "level": "N2",
+      "year": 2018,
+      "month": 7,
+      "file_count": 5,
+      "text_files": 2,
+      "ocr_files": 3,
+      "exam_sections": [
+        "全文",
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 9,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 184894
+    },
+    {
+      "level": "N2",
+      "year": 2018,
+      "month": 12,
+      "file_count": 5,
+      "text_files": 0,
+      "ocr_files": 5,
+      "exam_sections": [
+        "文法",
+        "読解",
+        "聴解",
+        "全文"
+      ],
+      "answer_sections": [
+        "読解",
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 104814
+    },
+    {
+      "level": "N2",
+      "year": 2011,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 141344
+    },
+    {
+      "level": "N2",
+      "year": 2011,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 13,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 145402
+    },
+    {
+      "level": "N2",
+      "year": 2011,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 77965
+    },
+    {
+      "level": "N2",
+      "year": 2016,
+      "month": 7,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__inline__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 155275
+    },
+    {
+      "level": "N2",
+      "year": 2016,
+      "month": 12,
+      "file_count": 3,
+      "text_files": 0,
+      "ocr_files": 3,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 151345
+    },
+    {
+      "level": "N2",
+      "year": 2016,
+      "month": null,
+      "file_count": 4,
+      "text_files": 0,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 3,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 94902
+    },
+    {
+      "level": "N2",
+      "year": 1999,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙"
+      ],
+      "answer_sections": [
+        "聴解",
+        "文字・語彙",
+        "文法"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 31627
+    },
+    {
+      "level": "N2",
+      "year": 1998,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "文法"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 34360
+    },
+    {
+      "level": "N2",
+      "year": 2002,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 27744
+    },
+    {
+      "level": "N2",
+      "year": 2003,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 1,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 27854
+    },
+    {
+      "level": "N2",
+      "year": 2004,
+      "month": null,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "文字・語彙",
+        "聴解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 23764
+    },
+    {
+      "level": "N5",
+      "year": 2013,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 26927
+    },
+    {
+      "level": "N5",
+      "year": 2023,
+      "month": 7,
+      "file_count": 1,
+      "text_files": 1,
+      "ocr_files": 0,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [
+        "読解"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": true,
+      "has_explanations": true,
+      "total_chars": 4138
+    },
+    {
+      "level": "N5",
+      "year": 2012,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 24102
+    },
+    {
+      "level": "N5",
+      "year": 2017,
+      "month": 7,
+      "file_count": 5,
+      "text_files": 1,
+      "ocr_files": 4,
+      "exam_sections": [
+        "文字・語彙",
+        "読解",
+        "聴解",
+        "文法",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 18400
+    },
+    {
+      "level": "N5",
+      "year": 2017,
+      "month": null,
+      "file_count": 2,
+      "text_files": 2,
+      "ocr_files": 0,
+      "exam_sections": [
+        "聴解"
+      ],
+      "answer_sections": [
+        "__flat__"
+      ],
+      "answer_problem_groups": 6,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 6600
+    },
+    {
+      "level": "N5",
+      "year": 2021,
+      "month": 12,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 7096
+    },
+    {
+      "level": "N5",
+      "year": 2021,
+      "month": null,
+      "file_count": 3,
+      "text_files": 2,
+      "ocr_files": 1,
+      "exam_sections": [
+        "読解",
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 11487
+    },
+    {
+      "level": "N5",
+      "year": 2018,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "聴解",
+        "読解",
+        "文法"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 29835
+    },
+    {
+      "level": "N5",
+      "year": 2011,
+      "month": null,
+      "file_count": 2,
+      "text_files": 0,
+      "ocr_files": 2,
+      "exam_sections": [
+        "聴解",
+        "文法",
+        "読解"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": true,
+      "total_chars": 46897
+    },
+    {
+      "level": "N5",
+      "year": 2016,
+      "month": null,
+      "file_count": 1,
+      "text_files": 0,
+      "ocr_files": 1,
+      "exam_sections": [
+        "全文"
+      ],
+      "answer_sections": [],
+      "answer_problem_groups": 0,
+      "has_listening": false,
+      "has_explanations": false,
+      "total_chars": 5893
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "level": "N4",
+  "year": 2022,
+  "month": 12,
+  "files": [
+    {
+      "source": "N4/2022年12月/Detailed answers N4 T12-2022.pdf",
+      "method": "text",
+      "char_count": 1420,
+      "labels": [
+        "answers"
+      ],
+      "sections_found": [],
+      "has_answers": true
+    }
+  ],
+  "exam_sections": {},
+  "answers": {
+    "読解": {
+      "4": [
+        4,
+        3,
+        4
+      ]
+    }
+  },
+  "listening_script": "",
+  "explanations": ""
+}

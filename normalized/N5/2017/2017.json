@@ -1,0 +1,81 @@
+{
+  "level": "N5",
+  "year": 2017,
+  "month": null,
+  "files": [
+    {
+      "source": "N5/2017/N5听力原文.pdf",
+      "method": "text",
+      "char_count": 5991,
+      "labels": [
+        "listening"
+      ],
+      "sections_found": [
+        "聴解"
+      ],
+      "has_answers": false
+    },
+    {
+      "source": "N5/2017/N5答案.pdf",
+      "method": "text",
+      "char_count": 609,
+      "labels": [
+        "answers"
+      ],
+      "sections_found": [],
+      "has_answers": true
+    }
+  ],
+  "exam_sections": {
+    "聴解": "61\n聴解スクリプト\n聴解スクリプト"
+  },
+  "answers": {
+    "__flat__": {
+      "1": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        1,
+        4,
+        4
+      ],
+      "2": [
+        3,
+        4,
+        3,
+        2,
+        4,
+        1,
+        3
+      ],
+      "3": [
+        3,
+        1,
+        3,
+        2,
+        3,
+        2
+      ],
+      "4": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "5": [
+        4,
+        1
+      ],
+      "6": [
+        2
+      ]
+    }
+  },
+  "listening_script": "",
+  "explanations": ""
+}

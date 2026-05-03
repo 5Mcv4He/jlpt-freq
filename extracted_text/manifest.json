@@ -1,0 +1,4312 @@
+[
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N1/2018/2018.07/1. 真题 2018年7月 N1.pdf",
+    "output_file": "extracted_text/N1/2018/2018.07_1. 真题 2018年7月 N1.txt",
+    "method": "ocr",
+    "char_count": 21782,
+    "extracted_at": "2026-05-03T00:42:04.839478"
+  },
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N1/2018/2018.12/18年12月N1真题.pdf",
+    "output_file": "extracted_text/N1/2018/2018.12_18年12月N1真题.txt",
+    "method": "ocr",
+    "char_count": 24433,
+    "extracted_at": "2026-05-03T00:42:41.210844"
+  },
+  {
+    "level": "N1",
+    "year": 2009,
+    "month": 12,
+    "source_file": "N1/1995-2009.12日本语能力测试真题详解N1.pdf",
+    "output_file": "extracted_text/N1/2009/2009.12_1995-2009.12日本语能力测试真题详解N1.txt",
+    "method": "ocr",
+    "char_count": 877404,
+    "extracted_at": "2026-05-03T00:59:19.163222"
+  },
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N1/2018/2018.07/2. 答案 + 解析 + 听力 2018年7月 N1.pdf",
+    "output_file": "extracted_text/N1/2018/2018.07_2. 答案 + 解析 + 听力 2018年7月 N1.txt",
+    "method": "ocr",
+    "char_count": 27313,
+    "extracted_at": "2026-05-03T00:59:45.495153"
+  },
+  {
+    "level": "N1",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N1/2010年/2010年12月/2010年12月N1听力解析.pdf",
+    "output_file": "extracted_text/N1/2010/2010.12_2010年12月N1听力解析.txt",
+    "method": "text",
+    "char_count": 17136,
+    "extracted_at": "2026-05-03T00:59:45.531137"
+  },
+  {
+    "level": "N1",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N1/2010年/2010年7月/2010年7月解析.pdf",
+    "output_file": "extracted_text/N1/2010/2010.07_2010年7月解析.txt",
+    "method": "ocr",
+    "char_count": 21195,
+    "extracted_at": "2026-05-03T01:00:12.854889"
+  },
+  {
+    "level": "N1",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N1/2011年/2011年12月/2011年12月N1听力解析.pdf",
+    "output_file": "extracted_text/N1/2011/2011.12_2011年12月N1听力解析.txt",
+    "method": "text",
+    "char_count": 19796,
+    "extracted_at": "2026-05-03T01:00:12.890546"
+  },
+  {
+    "level": "N1",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N1/2011年/2011年12月/2011年12月解析.pdf",
+    "output_file": "extracted_text/N1/2011/2011.12_2011年12月解析.txt",
+    "method": "ocr",
+    "char_count": 39760,
+    "extracted_at": "2026-05-03T01:00:54.915845"
+  },
+  {
+    "level": "N1",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N1/2011年/2011年7月/2011年7月解析.pdf",
+    "output_file": "extracted_text/N1/2011/2011.07_2011年7月解析.txt",
+    "method": "ocr",
+    "char_count": 24886,
+    "extracted_at": "2026-05-03T01:01:24.374788"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N1/2012年/2012年12月/2012年12月N1真题解析+听力材料(完整版).pdf",
+    "output_file": "extracted_text/N1/2012/2012.12_2012年12月N1真题解析+听力材料(完整版).txt",
+    "method": "text",
+    "char_count": 28044,
+    "extracted_at": "2026-05-03T01:01:24.511523"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N1/2012年/2012年12月/2012年12月日语一级听力原文及答案解析.pdf",
+    "output_file": "extracted_text/N1/2012/2012.12_2012年12月日语一级听力原文及答案解析.txt",
+    "method": "ocr",
+    "char_count": 12830,
+    "extracted_at": "2026-05-03T01:01:41.684770"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N1/2012年/2012年7月/2012年7月N1真题解析1~45.pdf",
+    "output_file": "extracted_text/N1/2012/2012.07_2012年7月N1真题解析1~45.txt",
+    "method": "ocr",
+    "char_count": 6788,
+    "extracted_at": "2026-05-03T01:01:52.443189"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N1/2012年/2012年7月/2012年7月N1真题阅读解析46~70.pdf",
+    "output_file": "extracted_text/N1/2012/2012.07_2012年7月N1真题阅读解析46~70.txt",
+    "method": "text",
+    "char_count": 8651,
+    "extracted_at": "2026-05-03T01:01:52.464928"
+  },
+  {
+    "level": "N1",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N1/2013年/2013年12月/2013年12月日语能力考试N1真题及详细解析翻译.pdf",
+    "output_file": "extracted_text/N1/2013/2013.12_2013年12月日语能力考试N1真题及详细解析翻译.txt",
+    "method": "ocr",
+    "char_count": 58321,
+    "extracted_at": "2026-05-03T01:03:27.549633"
+  },
+  {
+    "level": "N1",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N1/2013年/2013年7月/2013年7月N1真题解析&听力原文.pdf",
+    "output_file": "extracted_text/N1/2013/2013.07_2013年7月N1真题解析&听力原文.txt",
+    "method": "text",
+    "char_count": 18315,
+    "extracted_at": "2026-05-03T01:03:27.591949"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N1/2014年/2014年12月/2014年12月N1解析-1.pdf",
+    "output_file": "extracted_text/N1/2014/2014.12_2014年12月N1解析-1.txt",
+    "method": "ocr",
+    "char_count": 1565,
+    "extracted_at": "2026-05-03T01:03:29.740830"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N1/2014年/2014年12月/2014年12月N1解析-2.pdf",
+    "output_file": "extracted_text/N1/2014/2014.12_2014年12月N1解析-2.txt",
+    "method": "ocr",
+    "char_count": 3136,
+    "extracted_at": "2026-05-03T01:03:33.105265"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N1/2014年/2014年12月/2014年12月N1解析-3.pdf",
+    "output_file": "extracted_text/N1/2014/2014.12_2014年12月N1解析-3.txt",
+    "method": "ocr",
+    "char_count": 9730,
+    "extracted_at": "2026-05-03T01:03:42.360390"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N1/2014年/2014年12月/2014年12月N1解析-4听力.pdf",
+    "output_file": "extracted_text/N1/2014/2014.12_2014年12月N1解析-4听力.txt",
+    "method": "ocr",
+    "char_count": 10583,
+    "extracted_at": "2026-05-03T01:03:49.824636"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N1/2014年/2014年7月/2014年7月N1解析-1.pdf",
+    "output_file": "extracted_text/N1/2014/2014.07_2014年7月N1解析-1.txt",
+    "method": "ocr",
+    "char_count": 3053,
+    "extracted_at": "2026-05-03T01:03:53.838296"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N1/2014年/2014年7月/2014年7月N1解析-2.pdf",
+    "output_file": "extracted_text/N1/2014/2014.07_2014年7月N1解析-2.txt",
+    "method": "ocr",
+    "char_count": 3000,
+    "extracted_at": "2026-05-03T01:03:58.931437"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N1/2014年/2014年7月/2014年7月N1解析-3.pdf",
+    "output_file": "extracted_text/N1/2014/2014.07_2014年7月N1解析-3.txt",
+    "method": "ocr",
+    "char_count": 5170,
+    "extracted_at": "2026-05-03T01:04:05.254733"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N1/2015.07/2015-7真题.pdf",
+    "output_file": "extracted_text/N1/2015/2015.07_2015-7真题.txt",
+    "method": "text",
+    "char_count": 19666,
+    "extracted_at": "2026-05-03T01:04:05.297805"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N1/2015.07/2015-7答案.pdf",
+    "output_file": "extracted_text/N1/2015/2015.07_2015-7答案.txt",
+    "method": "ocr",
+    "char_count": 484,
+    "extracted_at": "2026-05-03T01:04:06.165311"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N1/2015.12/2015年12月日语能力考一级N1真题解析：听力.pdf",
+    "output_file": "extracted_text/N1/2015/2015.12_2015年12月日语能力考一级N1真题解析：听力.txt",
+    "method": "ocr",
+    "char_count": 1207,
+    "extracted_at": "2026-05-03T01:04:10.302553"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N1/2015.12/2015年12月日语能力考一级N1真题解析：读解.pdf",
+    "output_file": "extracted_text/N1/2015/2015.12_2015年12月日语能力考一级N1真题解析：读解.txt",
+    "method": "ocr",
+    "char_count": 762,
+    "extracted_at": "2026-05-03T01:04:11.919577"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N1/2015.07/词汇语法阅读解析/2015年7月日语真题解析.pdf",
+    "output_file": "extracted_text/N1/2015/2015.07_2015年7月日语真题解析.txt",
+    "method": "ocr",
+    "char_count": 13219,
+    "extracted_at": "2026-05-03T01:04:30.273712"
+  },
+  {
+    "level": "N1",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N1/2016.12/真题+音频/2016.12.N1.pdf",
+    "output_file": "extracted_text/N1/2016/2016.12_2016.12.N1.txt",
+    "method": "text",
+    "char_count": 18676,
+    "extracted_at": "2026-05-03T01:04:37.185983"
+  },
+  {
+    "level": "N1",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N1/2016.12/2016年12月N1听力原文.pdf",
+    "output_file": "extracted_text/N1/2016/2016.12_2016年12月N1听力原文.txt",
+    "method": "text",
+    "char_count": 12179,
+    "extracted_at": "2026-05-03T01:04:37.212881"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1/2017.07/2017.07.N1.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_2017.07.N1.txt",
+    "method": "text",
+    "char_count": 18471,
+    "extracted_at": "2026-05-03T01:05:00.867698"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1/2017.07/2017.07.N1听力原文.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_2017.07.N1听力原文.txt",
+    "method": "text",
+    "char_count": 11272,
+    "extracted_at": "2026-05-03T01:05:00.899298"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1/2017.07/2017.07.N1词汇解析.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_2017.07.N1词汇解析.txt",
+    "method": "text",
+    "char_count": 2904,
+    "extracted_at": "2026-05-03T01:05:00.920906"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1/2017.07/2017.07.N1语法解析.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_2017.07.N1语法解析.txt",
+    "method": "text",
+    "char_count": 4201,
+    "extracted_at": "2026-05-03T01:05:00.942061"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1/2017.07/2017.07.N1阅读解析.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_2017.07.N1阅读解析.txt",
+    "method": "text",
+    "char_count": 4753,
+    "extracted_at": "2026-05-03T01:05:00.962092"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N1/2017.12/2017年12月N1真题.pdf",
+    "output_file": "extracted_text/N1/2017/2017.12_2017年12月N1真题.txt",
+    "method": "text",
+    "char_count": 23929,
+    "extracted_at": "2026-05-03T01:05:01.048109"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N1/2017.12/2017年12月N1真题解析版.pdf",
+    "output_file": "extracted_text/N1/2017/2017.12_2017年12月N1真题解析版.txt",
+    "method": "text",
+    "char_count": 57361,
+    "extracted_at": "2026-05-03T01:05:01.189812"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N1/2017.12/2017年12月N1真题解析（截取版）.pdf",
+    "output_file": "extracted_text/N1/2017/2017.12_2017年12月N1真题解析（截取版）.txt",
+    "method": "text",
+    "char_count": 4275,
+    "extracted_at": "2026-05-03T01:05:01.235176"
+  },
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N1/2018/2018.12/2018年12月日语能力考N1真题-解析.pdf",
+    "output_file": "extracted_text/N1/2018/2018.12_2018年12月日语能力考N1真题-解析.txt",
+    "method": "ocr",
+    "char_count": 25619,
+    "extracted_at": "2026-05-03T01:05:40.711504"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N1/2019.12/2019年12月N1听力原文.pdf",
+    "output_file": "extracted_text/N1/2019/2019.12_2019年12月N1听力原文.txt",
+    "method": "ocr",
+    "char_count": 14569,
+    "extracted_at": "2026-05-03T01:06:06.615415"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N1/2019.7/2019年7月N1真题及答案.pdf",
+    "output_file": "extracted_text/N1/2019/2019.07_2019年7月N1真题及答案.txt",
+    "method": "ocr",
+    "char_count": 18469,
+    "extracted_at": "2026-05-03T01:06:32.435952"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N1/2019.7/2019年7月N1答案+解析+听力原文.pdf",
+    "output_file": "extracted_text/N1/2019/2019.07_2019年7月N1答案+解析+听力原文.txt",
+    "method": "ocr",
+    "char_count": 26540,
+    "extracted_at": "2026-05-03T01:07:16.092316"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N1/2019.7/2019年7月日语能力考试N1真题及详细解析翻译.pdf",
+    "output_file": "extracted_text/N1/2019/2019.07_2019年7月日语能力考试N1真题及详细解析翻译.txt",
+    "method": "ocr",
+    "char_count": 60420,
+    "extracted_at": "2026-05-03T01:08:58.498512"
+  },
+  {
+    "level": "N1",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N1真题/2020年12月N1真题&参考答案/2020年12月N1听力原文.pdf",
+    "output_file": "extracted_text/N1/2020/2020.12_2020年12月N1听力原文.txt",
+    "method": "ocr",
+    "char_count": 13179,
+    "extracted_at": "2026-05-03T01:09:20.792920"
+  },
+  {
+    "level": "N1",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N1/2020.12/2020年12月N1真题.pdf",
+    "output_file": "extracted_text/N1/2020/2020.12_2020年12月N1真题.txt",
+    "method": "text",
+    "char_count": 23643,
+    "extracted_at": "2026-05-03T01:09:20.908543"
+  },
+  {
+    "level": "N1",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N1/2020.12/2020年12月N1真题及解析.pdf",
+    "output_file": "extracted_text/N1/2020/2020.12_2020年12月N1真题及解析.txt",
+    "method": "ocr",
+    "char_count": 18813,
+    "extracted_at": "2026-05-03T01:09:48.610738"
+  },
+  {
+    "level": "N1",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N1真题/2020年12月N1真题&参考答案/2020年12月N1真题（附答案）.pdf",
+    "output_file": "extracted_text/N1/2020/2020.12_2020年12月N1真题（附答案）.txt",
+    "method": "text",
+    "char_count": 20907,
+    "extracted_at": "2026-05-03T01:09:48.697613"
+  },
+  {
+    "level": "N1",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N1/2020.12/2020年12月日语等级考试一级N1真题解析：听力.pdf",
+    "output_file": "extracted_text/N1/2020/2020.12_2020年12月日语等级考试一级N1真题解析：听力.txt",
+    "method": "text",
+    "char_count": 1168,
+    "extracted_at": "2026-05-03T01:09:48.705379"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N1真题/2021年12月N1真题&参考答案/2021年12月N1真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2021/2021.12_2021年12月N1真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 16169,
+    "extracted_at": "2026-05-03T01:09:48.790765"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N1真题/2021年12月N1真题&参考答案/2021年12月N1解析.pdf",
+    "output_file": "extracted_text/N1/2021/2021.12_2021年12月N1解析.txt",
+    "method": "text",
+    "char_count": 25134,
+    "extracted_at": "2026-05-03T01:09:48.835807"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1真题/2021年7月N1真题&参考答案/2021年7月N1-听力原文.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1-听力原文.txt",
+    "method": "ocr",
+    "char_count": 12642,
+    "extracted_at": "2026-05-03T01:10:08.705486"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1真题/2021年7月N1真题&参考答案/2021年7月N1-答案.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1-答案.txt",
+    "method": "ocr",
+    "char_count": 436,
+    "extracted_at": "2026-05-03T01:10:10.307214"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1真题/2021年7月N1真题&参考答案/2021年7月N1-解析.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1-解析.txt",
+    "method": "ocr",
+    "char_count": 11843,
+    "extracted_at": "2026-05-03T01:10:30.403609"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1真题/2021年7月N1真题&参考答案/2021年7月N1-试卷.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1-试卷.txt",
+    "method": "ocr",
+    "char_count": 20503,
+    "extracted_at": "2026-05-03T01:11:08.453713"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1/2021.7/2021年7月N1真题(1).pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1真题(1).txt",
+    "method": "ocr",
+    "char_count": 22932,
+    "extracted_at": "2026-05-03T01:11:48.944290"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1/2021.7/2021.7/2021年7月N1真题(1)_Password_Removed.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1真题(1)_Password_Removed.txt",
+    "method": "ocr",
+    "char_count": 22932,
+    "extracted_at": "2026-05-03T01:12:29.070411"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1真题/2021年7月N1真题&参考答案/2021年7月N1真题及全解析｜帝京日语.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1真题及全解析｜帝京日语.txt",
+    "method": "text",
+    "char_count": 73838,
+    "extracted_at": "2026-05-03T01:12:29.338085"
+  },
+  {
+    "level": "N1",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N1/2021.7/2021年7月N1真题听力原文.pdf",
+    "output_file": "extracted_text/N1/2021/2021.07_2021年7月N1真题听力原文.txt",
+    "method": "ocr",
+    "char_count": 13065,
+    "extracted_at": "2026-05-03T01:12:48.117201"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N1真题/2022年12月N1真题&参考答案/2022年12月N1真题&参考答案.pdf",
+    "output_file": "extracted_text/N1/2022/2022.12_2022年12月N1真题&参考答案.txt",
+    "method": "ocr",
+    "char_count": 30310,
+    "extracted_at": "2026-05-03T01:13:34.485688"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N1真题/2022年12月N1真题&参考答案/2022年12月N1真题及解析.pdf",
+    "output_file": "extracted_text/N1/2022/2022.12_2022年12月N1真题及解析.txt",
+    "method": "text",
+    "char_count": 67042,
+    "extracted_at": "2026-05-03T01:13:34.996249"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 7,
+    "source_file": "N1真题/2022年12月N1真题&参考答案/2022年7月N1真题及解析.pdf",
+    "output_file": "extracted_text/N1/2022/2022.07_2022年7月N1真题及解析.txt",
+    "method": "text",
+    "char_count": 72415,
+    "extracted_at": "2026-05-03T01:13:35.242319"
+  },
+  {
+    "level": "N1",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N1真题/2023年12月N1真题&参考答案/2023年12月N1真题.pdf",
+    "output_file": "extracted_text/N1/2023/2023.12_2023年12月N1真题.txt",
+    "method": "ocr",
+    "char_count": 20643,
+    "extracted_at": "2026-05-03T01:14:07.343187"
+  },
+  {
+    "level": "N1",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N1真题/2023年7月N1真题&参考答案/2023年7月N1真题.pdf",
+    "output_file": "extracted_text/N1/2023/2023.07_2023年7月N1真题.txt",
+    "method": "text",
+    "char_count": 15900,
+    "extracted_at": "2026-05-03T01:14:07.385750"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N1/2022.12/Answer N1 T12-2022.pdf",
+    "output_file": "extracted_text/N1/2022/2022.12_Answer N1 T12-2022.txt",
+    "method": "ocr",
+    "char_count": 768,
+    "extracted_at": "2026-05-03T01:14:09.084700"
+  },
+  {
+    "level": "N1",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N1/2023.12/Answer N1 T12-2023.pdf",
+    "output_file": "extracted_text/N1/2023/2023.12_Answer N1 T12-2023.txt",
+    "method": "text",
+    "char_count": 2965,
+    "extracted_at": "2026-05-03T01:14:09.115409"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N1/2022.12/N1 Listening Script T12ー2022.pdf",
+    "output_file": "extracted_text/N1/2022/2022.12_N1 Listening Script T12ー2022.txt",
+    "method": "text",
+    "char_count": 10329,
+    "extracted_at": "2026-05-03T01:14:09.155821"
+  },
+  {
+    "level": "N1",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N1/2023.12/N1 Listening Script T12ー2023.pdf",
+    "output_file": "extracted_text/N1/2023/2023.12_N1 Listening Script T12ー2023.txt",
+    "method": "text",
+    "char_count": 9814,
+    "extracted_at": "2026-05-03T01:14:09.207939"
+  },
+  {
+    "level": "N1",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N1/2022.12/N1 T12-2022[MARK].pdf",
+    "output_file": "extracted_text/N1/2022/2022.12_N1 T12-2022[MARK].txt",
+    "method": "ocr",
+    "char_count": 19773,
+    "extracted_at": "2026-05-03T01:14:38.385787"
+  },
+  {
+    "level": "N1",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N1/2023.12/N1 Test T12-2023.pdf",
+    "output_file": "extracted_text/N1/2023/2023.12_N1 Test T12-2023.txt",
+    "method": "ocr",
+    "char_count": 27170,
+    "extracted_at": "2026-05-03T01:15:25.643657"
+  },
+  {
+    "level": "N1",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2010.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2010/2010.12_n1-2010.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45531,
+    "extracted_at": "2026-05-03T01:16:13.339563"
+  },
+  {
+    "level": "N1",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2010.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2010/2010.07_n1-2010.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 44822,
+    "extracted_at": "2026-05-03T01:17:01.165280"
+  },
+  {
+    "level": "N1",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2011.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2011/2011.12_n1-2011.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 48024,
+    "extracted_at": "2026-05-03T01:17:51.518780"
+  },
+  {
+    "level": "N1",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2011.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2011/2011.07_n1-2011.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 43572,
+    "extracted_at": "2026-05-03T01:18:37.712405"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2012.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2012/2012.12_n1-2012.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 48804,
+    "extracted_at": "2026-05-03T01:19:26.337620"
+  },
+  {
+    "level": "N1",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2012.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2012/2012.07_n1-2012.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 46205,
+    "extracted_at": "2026-05-03T01:20:14.532778"
+  },
+  {
+    "level": "N1",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2013.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2013/2013.12_n1-2013.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 44907,
+    "extracted_at": "2026-05-03T01:21:01.763837"
+  },
+  {
+    "level": "N1",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2013.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2013/2013.07_n1-2013.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45489,
+    "extracted_at": "2026-05-03T01:21:48.084041"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2014.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2014/2014.12_n1-2014.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 46212,
+    "extracted_at": "2026-05-03T01:22:34.016085"
+  },
+  {
+    "level": "N1",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2014.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2014/2014.07_n1-2014.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45286,
+    "extracted_at": "2026-05-03T01:23:20.813284"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2015.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2015/2015.12_n1-2015.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 48678,
+    "extracted_at": "2026-05-03T01:24:10.880871"
+  },
+  {
+    "level": "N1",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2015.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2015/2015.07_n1-2015.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 49905,
+    "extracted_at": "2026-05-03T01:25:01.154861"
+  },
+  {
+    "level": "N1",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2016.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2016/2016.12_n1-2016.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 50350,
+    "extracted_at": "2026-05-03T01:25:51.525030"
+  },
+  {
+    "level": "N1",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2016.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2016/2016.07_n1-2016.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 48519,
+    "extracted_at": "2026-05-03T01:26:40.323699"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2017.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2017/2017.12_n1-2017.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 48705,
+    "extracted_at": "2026-05-03T01:27:29.761791"
+  },
+  {
+    "level": "N1",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2017.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2017/2017.07_n1-2017.7真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 570,
+    "extracted_at": "2026-05-03T01:27:30.039556"
+  },
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2018.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2018/2018.12_n1-2018.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45600,
+    "extracted_at": "2026-05-03T01:28:55.815944"
+  },
+  {
+    "level": "N1",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N1真题/2010-2018年n1真题+答案+听力原文/n1-2018.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2018/2018.07_n1-2018.7真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45620,
+    "extracted_at": "2026-05-03T01:29:51.571002"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N1真题/n1-2019.12真题+答案+听力原文/n1-2019.12真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2019/2019.12_n1-2019.12真题+答案+听力原文.txt",
+    "method": "ocr",
+    "char_count": 45390,
+    "extracted_at": "2026-05-03T01:31:39.040768"
+  },
+  {
+    "level": "N1",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N1真题/n1-2019.12真题+答案+听力原文/n1-2019.7真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N1/2019/2019.07_n1-2019.7真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 43446,
+    "extracted_at": "2026-05-03T01:31:39.111637"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N2真题/18年12月N2真题.pdf",
+    "output_file": "extracted_text/N2/2018/2018.12_18年12月N2真题.txt",
+    "method": "ocr",
+    "char_count": 22521,
+    "extracted_at": "2026-05-03T01:32:12.176325"
+  },
+  {
+    "level": "N2",
+    "year": 1998,
+    "month": null,
+    "source_file": "N2/1998年/1998年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/1998/1998_1998年日语能力考试2级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 34360,
+    "extracted_at": "2026-05-03T01:32:52.737513"
+  },
+  {
+    "level": "N2",
+    "year": 1999,
+    "month": null,
+    "source_file": "N2/1999年/1999年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/1999/1999_1999年日语能力考试2级真题及答案.txt",
+    "method": "text",
+    "char_count": 31627,
+    "extracted_at": "2026-05-03T01:32:52.786158"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N2真题/2. 答案+解析+听力文本 2018年7月 N2_NoRestriction.pdf",
+    "output_file": "extracted_text/N2/2018/2018.07_2. 答案+解析+听力文本 2018年7月 N2_NoRestriction.txt",
+    "method": "text",
+    "char_count": 18755,
+    "extracted_at": "2026-05-03T01:32:52.834986"
+  },
+  {
+    "level": "N2",
+    "year": 2002,
+    "month": null,
+    "source_file": "N2/2002年/2002年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/2002/2002_2002年日语能力考试2级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 27744,
+    "extracted_at": "2026-05-03T01:33:30.307901"
+  },
+  {
+    "level": "N2",
+    "year": 2003,
+    "month": null,
+    "source_file": "N2/2003年/2003年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/2003/2003_2003年日语能力考试2级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 27854,
+    "extracted_at": "2026-05-03T01:34:00.348589"
+  },
+  {
+    "level": "N2",
+    "year": 2004,
+    "month": null,
+    "source_file": "N2/2004年/2004年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/2004/2004_2004年日语能力考试2级真题及答案.txt",
+    "method": "text",
+    "char_count": 23764,
+    "extracted_at": "2026-05-03T01:34:00.384823"
+  },
+  {
+    "level": "N2",
+    "year": 2007,
+    "month": null,
+    "source_file": "N2/2007年/2007年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/2007/2007_2007年日语能力考试2级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 29206,
+    "extracted_at": "2026-05-03T01:34:38.475224"
+  },
+  {
+    "level": "N2",
+    "year": 2008,
+    "month": null,
+    "source_file": "N2/2008年/2008 N2补听力图.pdf",
+    "output_file": "extracted_text/N2/2008/2008_2008 N2补听力图.txt",
+    "method": "text",
+    "char_count": 21618,
+    "extracted_at": "2026-05-03T01:34:38.508701"
+  },
+  {
+    "level": "N2",
+    "year": 2008,
+    "month": null,
+    "source_file": "N2/2008年/2008年日语能力考试2级真题及答案.pdf",
+    "output_file": "extracted_text/N2/2008/2008_2008年日语能力考试2级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 32804,
+    "extracted_at": "2026-05-03T01:35:08.415407"
+  },
+  {
+    "level": "N2",
+    "year": 2009,
+    "month": 12,
+    "source_file": "N2/2009.12/2009年12月.pdf",
+    "output_file": "extracted_text/N2/2009/2009.12_2009年12月.txt",
+    "method": "text",
+    "char_count": 26156,
+    "extracted_at": "2026-05-03T01:35:08.449484"
+  },
+  {
+    "level": "N2",
+    "year": 2009,
+    "month": 7,
+    "source_file": "N2/2009.07/2009年7月.pdf",
+    "output_file": "extracted_text/N2/2009/2009.07_2009年7月.txt",
+    "method": "text",
+    "char_count": 24482,
+    "extracted_at": "2026-05-03T01:35:08.475564"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2010年07月.pdf",
+    "output_file": "extracted_text/N2/2010/2010.07_2010年07月.txt",
+    "method": "ocr",
+    "char_count": 34903,
+    "extracted_at": "2026-05-03T01:35:55.504639"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2010年12月.pdf",
+    "output_file": "extracted_text/N2/2010/2010.12_2010年12月.txt",
+    "method": "ocr",
+    "char_count": 38109,
+    "extracted_at": "2026-05-03T01:36:47.044584"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N2/2010.12/词汇语法阅读/2010年12月N2真题解析.pdf",
+    "output_file": "extracted_text/N2/2010/2010.12_2010年12月N2真题解析.txt",
+    "method": "ocr",
+    "char_count": 8605,
+    "extracted_at": "2026-05-03T01:36:57.270569"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2011年07月.pdf",
+    "output_file": "extracted_text/N2/2011/2011.07_2011年07月.txt",
+    "method": "ocr",
+    "char_count": 37683,
+    "extracted_at": "2026-05-03T01:37:47.355031"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2011年12月.pdf",
+    "output_file": "extracted_text/N2/2011/2011.12_2011年12月.txt",
+    "method": "ocr",
+    "char_count": 36242,
+    "extracted_at": "2026-05-03T01:38:35.433554"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2012年07月.pdf",
+    "output_file": "extracted_text/N2/2012/2012.07_2012年07月.txt",
+    "method": "ocr",
+    "char_count": 36438,
+    "extracted_at": "2026-05-03T01:39:22.822545"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2012年12月.pdf",
+    "output_file": "extracted_text/N2/2012/2012.12_2012年12月.txt",
+    "method": "ocr",
+    "char_count": 36275,
+    "extracted_at": "2026-05-03T01:40:09.717351"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2013年07月.pdf",
+    "output_file": "extracted_text/N2/2013/2013.07_2013年07月.txt",
+    "method": "ocr",
+    "char_count": 36079,
+    "extracted_at": "2026-05-03T01:40:56.161053"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2013年12月.pdf",
+    "output_file": "extracted_text/N2/2013/2013.12_2013年12月.txt",
+    "method": "ocr",
+    "char_count": 37010,
+    "extracted_at": "2026-05-03T01:41:45.728888"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2014年07月.pdf",
+    "output_file": "extracted_text/N2/2014/2014.07_2014年07月.txt",
+    "method": "ocr",
+    "char_count": 37131,
+    "extracted_at": "2026-05-03T01:42:37.453260"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2014年12月.pdf",
+    "output_file": "extracted_text/N2/2014/2014.12_2014年12月.txt",
+    "method": "ocr",
+    "char_count": 39327,
+    "extracted_at": "2026-05-03T01:43:31.051051"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2015年07月.pdf",
+    "output_file": "extracted_text/N2/2015/2015.07_2015年07月.txt",
+    "method": "ocr",
+    "char_count": 40441,
+    "extracted_at": "2026-05-03T01:44:25.520705"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2015年12月.pdf",
+    "output_file": "extracted_text/N2/2015/2015.12_2015年12月.txt",
+    "method": "ocr",
+    "char_count": 39470,
+    "extracted_at": "2026-05-03T01:45:17.463296"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2016年07月.pdf",
+    "output_file": "extracted_text/N2/2016/2016.07_2016年07月.txt",
+    "method": "ocr",
+    "char_count": 39929,
+    "extracted_at": "2026-05-03T01:46:11.424473"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2016年12月.pdf",
+    "output_file": "extracted_text/N2/2016/2016.12_2016年12月.txt",
+    "method": "ocr",
+    "char_count": 39953,
+    "extracted_at": "2026-05-03T01:47:05.590081"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2017年07月.pdf",
+    "output_file": "extracted_text/N2/2017/2017.07_2017年07月.txt",
+    "method": "ocr",
+    "char_count": 39210,
+    "extracted_at": "2026-05-03T01:47:58.998729"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2017年12月.pdf",
+    "output_file": "extracted_text/N2/2017/2017.12_2017年12月.txt",
+    "method": "ocr",
+    "char_count": 40416,
+    "extracted_at": "2026-05-03T01:48:51.455710"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2018年07月.pdf",
+    "output_file": "extracted_text/N2/2018/2018.07_2018年07月.txt",
+    "method": "ocr",
+    "char_count": 39951,
+    "extracted_at": "2026-05-03T01:49:46.027894"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N2真题/2010—2018年N2真题【推荐】/2018年12月.pdf",
+    "output_file": "extracted_text/N2/2018/2018.12_2018年12月.txt",
+    "method": "ocr",
+    "char_count": 16951,
+    "extracted_at": "2026-05-03T01:50:13.369108"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N2真题/2018年12月日语能力考N2真题-解析.pdf",
+    "output_file": "extracted_text/N2/2018/2018.12_2018年12月日语能力考N2真题-解析.txt",
+    "method": "ocr",
+    "char_count": 24974,
+    "extracted_at": "2026-05-03T01:50:52.557360"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N2真题/2018年7月N2级真题（全）.pdf",
+    "output_file": "extracted_text/N2/2018/2018.07_2018年7月N2级真题（全）.txt",
+    "method": "text",
+    "char_count": 16072,
+    "extracted_at": "2026-05-03T01:50:52.589625"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N2真题/19年12月/2019年12月N2全解析（详细版）.pdf",
+    "output_file": "extracted_text/N2/2019/2019.12_2019年12月N2全解析（详细版）.txt",
+    "method": "text",
+    "char_count": 37448,
+    "extracted_at": "2026-05-03T01:50:52.674957"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N2真题/2019年12月N2真题及全解析.pdf",
+    "output_file": "extracted_text/N2/2019/2019.12_2019年12月N2真题及全解析.txt",
+    "method": "ocr",
+    "char_count": 68326,
+    "extracted_at": "2026-05-03T01:52:17.411107"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N2真题/19年12月/2019年12月_n2_听力原文.pdf",
+    "output_file": "extracted_text/N2/2019/2019.12_2019年12月_n2_听力原文.txt",
+    "method": "ocr",
+    "char_count": 15232,
+    "extracted_at": "2026-05-03T01:52:28.394033"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N2真题/19年12月/2019年12月_n2_考卷.pdf",
+    "output_file": "extracted_text/N2/2019/2019.12_2019年12月_n2_考卷.txt",
+    "method": "ocr",
+    "char_count": 21021,
+    "extracted_at": "2026-05-03T01:52:51.017093"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N2真题/2019年7月N2真题.pdf",
+    "output_file": "extracted_text/N2/2019/2019.07_2019年7月N2真题.txt",
+    "method": "ocr",
+    "char_count": 20254,
+    "extracted_at": "2026-05-03T01:53:19.191636"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N2真题/2019年7月N2真题及答案.pdf",
+    "output_file": "extracted_text/N2/2019/2019.07_2019年7月N2真题及答案.txt",
+    "method": "ocr",
+    "char_count": 17435,
+    "extracted_at": "2026-05-03T01:53:40.523584"
+  },
+  {
+    "level": "N2",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N2真题/20年12月/2020年12月N2听力解析.pdf",
+    "output_file": "extracted_text/N2/2020/2020.12_2020年12月N2听力解析.txt",
+    "method": "text",
+    "char_count": 2426,
+    "extracted_at": "2026-05-03T01:53:40.544222"
+  },
+  {
+    "level": "N2",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N2真题/20年12月/2020年12月N2真题+答案.pdf",
+    "output_file": "extracted_text/N2/2020/2020.12_2020年12月N2真题+答案.txt",
+    "method": "text",
+    "char_count": 17345,
+    "extracted_at": "2026-05-03T01:53:40.607083"
+  },
+  {
+    "level": "N2",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N2/2020/2020年12月N2真题+答案.pdf",
+    "output_file": "extracted_text/N2/2020/2020.12_2020年12月N2真题+答案.txt",
+    "method": "ocr",
+    "char_count": 19822,
+    "extracted_at": "2026-05-03T01:54:07.046698"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N2真题/2021年12月N2真题.pdf",
+    "output_file": "extracted_text/N2/2021/2021.12_2021年12月N2真题.txt",
+    "method": "ocr",
+    "char_count": 16585,
+    "extracted_at": "2026-05-03T01:54:39.295912"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N2真题/2021年12月N2解析+听力原文.pdf",
+    "output_file": "extracted_text/N2/2021/2021.12_2021年12月N2解析+听力原文.txt",
+    "method": "text",
+    "char_count": 20294,
+    "extracted_at": "2026-05-03T01:54:39.325918"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N2真题/21年7月/2021年7月N2-听力原文.pdf",
+    "output_file": "extracted_text/N2/2021/2021.07_2021年7月N2-听力原文.txt",
+    "method": "ocr",
+    "char_count": 9625,
+    "extracted_at": "2026-05-03T01:54:53.734818"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N2真题/21年7月/2021年7月N2-真题（全）.pdf",
+    "output_file": "extracted_text/N2/2021/2021.07_2021年7月N2-真题（全）.txt",
+    "method": "ocr",
+    "char_count": 19072,
+    "extracted_at": "2026-05-03T01:55:28.795146"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N2真题/21年7月/2021年7月N2-解析.pdf",
+    "output_file": "extracted_text/N2/2021/2021.07_2021年7月N2-解析.txt",
+    "method": "ocr",
+    "char_count": 11615,
+    "extracted_at": "2026-05-03T01:55:45.334187"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N2/2021.7/2021年7月N2真题.pdf",
+    "output_file": "extracted_text/N2/2021/2021.07_2021年7月N2真题.txt",
+    "method": "ocr",
+    "char_count": 19156,
+    "extracted_at": "2026-05-03T01:56:24.089966"
+  },
+  {
+    "level": "N2",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N2真题/2021年7月N2真题及全解析.pdf",
+    "output_file": "extracted_text/N2/2021/2021.07_2021年7月N2真题及全解析.txt",
+    "method": "text",
+    "char_count": 64091,
+    "extracted_at": "2026-05-03T01:56:24.305796"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 7,
+    "source_file": "N2真题/2022年7月N2真题.pdf",
+    "output_file": "extracted_text/N2/2022/2022.07_2022年7月N2真题.txt",
+    "method": "text",
+    "char_count": 25472,
+    "extracted_at": "2026-05-03T01:56:24.415185"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 7,
+    "source_file": "N2真题/22年7月/2022年7月N2真题【微信公众号：日语全攻略呀】.pdf",
+    "output_file": "extracted_text/N2/2022/2022.07_2022年7月N2真题【微信公众号：日语全攻略呀】.txt",
+    "method": "ocr",
+    "char_count": 14509,
+    "extracted_at": "2026-05-03T01:56:42.585840"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 7,
+    "source_file": "N2真题/22年7月/2022年7月N2答案及解析.pdf",
+    "output_file": "extracted_text/N2/2022/2022.07_2022年7月N2答案及解析.txt",
+    "method": "ocr",
+    "char_count": 24281,
+    "extracted_at": "2026-05-03T01:57:23.189076"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N2真题/23.12/2023年12月N2真题.pdf",
+    "output_file": "extracted_text/N2/2023/2023.12_2023年12月N2真题.txt",
+    "method": "ocr",
+    "char_count": 29998,
+    "extracted_at": "2026-05-03T01:58:10.874505"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N2真题/23.7/2023年7月N2真题（修订版）.pdf",
+    "output_file": "extracted_text/N2/2023/2023.07_2023年7月N2真题（修订版）.txt",
+    "method": "ocr",
+    "char_count": 15436,
+    "extracted_at": "2026-05-03T01:58:40.492022"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N2真题/23.7/2023年7月日语N2答案+解析+听力原文.pdf",
+    "output_file": "extracted_text/N2/2023/2023.07_2023年7月日语N2答案+解析+听力原文.txt",
+    "method": "ocr",
+    "char_count": 24364,
+    "extracted_at": "2026-05-03T01:59:58.675767"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N2真题/22年12月/6123449700272312022年12月N2答案及解析.pdf",
+    "output_file": "extracted_text/N2/2022/2022.12_6123449700272312022年12月N2答案及解析.txt",
+    "method": "text",
+    "char_count": 7885,
+    "extracted_at": "2026-05-03T01:59:58.705568"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N2/N2 12-2022/Answer N2 T12-2022.pdf",
+    "output_file": "extracted_text/N2/2022/2022.12_Answer N2 T12-2022.txt",
+    "method": "ocr",
+    "char_count": 902,
+    "extracted_at": "2026-05-03T02:00:00.403842"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N2/N2 12-2023/Answer N2 T12-2023.pdf",
+    "output_file": "extracted_text/N2/2023/2023.12_Answer N2 T12-2023.txt",
+    "method": "text",
+    "char_count": 2629,
+    "extracted_at": "2026-05-03T02:00:00.432782"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N2/N2 12-2022/Listening Script N2 T12-2022.pdf",
+    "output_file": "extracted_text/N2/2022/2022.12_Listening Script N2 T12-2022.txt",
+    "method": "text",
+    "char_count": 10043,
+    "extracted_at": "2026-05-03T02:00:00.471312"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N2/N2 12-2023/Listening Script N2 T12-2023.pdf",
+    "output_file": "extracted_text/N2/2023/2023.12_Listening Script N2 T12-2023.txt",
+    "method": "text",
+    "char_count": 8810,
+    "extracted_at": "2026-05-03T02:00:00.517487"
+  },
+  {
+    "level": "N2",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N2/N2 12-2022/N2 T12-2022 Complete version.pdf",
+    "output_file": "extracted_text/N2/2022/2022.12_N2 T12-2022 Complete version.txt",
+    "method": "text",
+    "char_count": 2941,
+    "extracted_at": "2026-05-03T02:00:00.547901"
+  },
+  {
+    "level": "N2",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N2/N2 12-2023/N2 Test T12-2023.pdf",
+    "output_file": "extracted_text/N2/2023/2023.12_N2 Test T12-2023.txt",
+    "method": "ocr",
+    "char_count": 39060,
+    "extracted_at": "2026-05-03T02:01:06.177807"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N2/N2-2011-07/N2-2011-07-真题.pdf",
+    "output_file": "extracted_text/N2/2011/2011.07_N2-2011-07-真题.txt",
+    "method": "ocr",
+    "char_count": 79860,
+    "extracted_at": "2026-05-03T02:01:40.789507"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N2/N2-2011-07/N2-2011-07-答案.pdf",
+    "output_file": "extracted_text/N2/2011/2011.07_N2-2011-07-答案.txt",
+    "method": "ocr",
+    "char_count": 23801,
+    "extracted_at": "2026-05-03T02:02:01.212843"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N2/N2-2011-12/N2-2011-12-真题.pdf",
+    "output_file": "extracted_text/N2/2011/2011.12_N2-2011-12-真题.txt",
+    "method": "ocr",
+    "char_count": 85138,
+    "extracted_at": "2026-05-03T02:02:36.742426"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N2/N2-2011-12/N2-2011-12-答案.pdf",
+    "output_file": "extracted_text/N2/2011/2011.12_N2-2011-12-答案.txt",
+    "method": "ocr",
+    "char_count": 24022,
+    "extracted_at": "2026-05-03T02:02:57.791351"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N2/N2-2012-07/N2-2012-07-真题.pdf",
+    "output_file": "extracted_text/N2/2012/2012.07_N2-2012-07-真题.txt",
+    "method": "ocr",
+    "char_count": 85554,
+    "extracted_at": "2026-05-03T02:03:32.909081"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N2/N2-2012-07/N2-2012-07-答案.pdf",
+    "output_file": "extracted_text/N2/2012/2012.07_N2-2012-07-答案.txt",
+    "method": "ocr",
+    "char_count": 23541,
+    "extracted_at": "2026-05-03T02:03:53.629316"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N2/N2-2012-12/N2-2012-12-真题.pdf",
+    "output_file": "extracted_text/N2/2012/2012.12_N2-2012-12-真题.txt",
+    "method": "ocr",
+    "char_count": 83895,
+    "extracted_at": "2026-05-03T02:04:29.628598"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N2/N2-2012-12/N2-2012-12-答案.pdf",
+    "output_file": "extracted_text/N2/2012/2012.12_N2-2012-12-答案.txt",
+    "method": "ocr",
+    "char_count": 23523,
+    "extracted_at": "2026-05-03T02:04:50.737340"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N2/N2-2013-07/N2-2013-07-真题.pdf",
+    "output_file": "extracted_text/N2/2013/2013.07_N2-2013-07-真题.txt",
+    "method": "ocr",
+    "char_count": 83060,
+    "extracted_at": "2026-05-03T02:05:25.036100"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N2/N2-2013-07/N2-2013-07-答案.pdf",
+    "output_file": "extracted_text/N2/2013/2013.07_N2-2013-07-答案.txt",
+    "method": "ocr",
+    "char_count": 22418,
+    "extracted_at": "2026-05-03T02:05:46.048531"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N2/N2-2013-12/N2-2013-12-真题.pdf",
+    "output_file": "extracted_text/N2/2013/2013.12_N2-2013-12-真题.txt",
+    "method": "ocr",
+    "char_count": 84784,
+    "extracted_at": "2026-05-03T02:06:21.572690"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N2/N2-2013-12/N2-2013-12-答案.pdf",
+    "output_file": "extracted_text/N2/2013/2013.12_N2-2013-12-答案.txt",
+    "method": "ocr",
+    "char_count": 24004,
+    "extracted_at": "2026-05-03T02:06:43.233752"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N2/N2-2014-07/N2-2014-07-真题.pdf",
+    "output_file": "extracted_text/N2/2014/2014.07_N2-2014-07-真题.txt",
+    "method": "ocr",
+    "char_count": 90218,
+    "extracted_at": "2026-05-03T02:07:20.138661"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N2/N2-2014-07/N2-2014-07-答案.pdf",
+    "output_file": "extracted_text/N2/2014/2014.07_N2-2014-07-答案.txt",
+    "method": "ocr",
+    "char_count": 26083,
+    "extracted_at": "2026-05-03T02:07:43.407515"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N2/N2-2014-12/N2-2014-12-真题.pdf",
+    "output_file": "extracted_text/N2/2014/2014.12_N2-2014-12-真题.txt",
+    "method": "ocr",
+    "char_count": 83540,
+    "extracted_at": "2026-05-03T02:08:19.646533"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N2/N2-2014-12/N2-2014-12-答案.pdf",
+    "output_file": "extracted_text/N2/2014/2014.12_N2-2014-12-答案.txt",
+    "method": "ocr",
+    "char_count": 25449,
+    "extracted_at": "2026-05-03T02:08:44.114145"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N2/N2-2015-07/N2-2015-07-真题.pdf",
+    "output_file": "extracted_text/N2/2015/2015.07_N2-2015-07-真题.txt",
+    "method": "ocr",
+    "char_count": 85914,
+    "extracted_at": "2026-05-03T02:09:20.369598"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 7,
+    "source_file": "N2/N2-2015-07/N2-2015-07-答案.pdf",
+    "output_file": "extracted_text/N2/2015/2015.07_N2-2015-07-答案.txt",
+    "method": "ocr",
+    "char_count": 27700,
+    "extracted_at": "2026-05-03T02:09:45.204149"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N2/N2-2015-12/N2-2015-12-真题.pdf",
+    "output_file": "extracted_text/N2/2015/2015.12_N2-2015-12-真题.txt",
+    "method": "ocr",
+    "char_count": 82857,
+    "extracted_at": "2026-05-03T02:10:21.273846"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N2/N2-2015-12/N2-2015-12-答案.pdf",
+    "output_file": "extracted_text/N2/2015/2015.12_N2-2015-12-答案.txt",
+    "method": "ocr",
+    "char_count": 28254,
+    "extracted_at": "2026-05-03T02:10:46.542509"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N2/N2-2016-07/N2-2016-07-真题.pdf",
+    "output_file": "extracted_text/N2/2016/2016.07_N2-2016-07-真题.txt",
+    "method": "ocr",
+    "char_count": 88546,
+    "extracted_at": "2026-05-03T02:11:25.581500"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N2/N2-2016-07/N2-2016-07-答案.pdf",
+    "output_file": "extracted_text/N2/2016/2016.07_N2-2016-07-答案.txt",
+    "method": "ocr",
+    "char_count": 26800,
+    "extracted_at": "2026-05-03T02:11:49.852594"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N2/N2-2016-12/N2-2016-12-真题.pdf",
+    "output_file": "extracted_text/N2/2016/2016.12_N2-2016-12-真题.txt",
+    "method": "ocr",
+    "char_count": 81855,
+    "extracted_at": "2026-05-03T02:12:24.346170"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N2/N2-2016-12/N2-2016-12-答案.pdf",
+    "output_file": "extracted_text/N2/2016/2016.12_N2-2016-12-答案.txt",
+    "method": "ocr",
+    "char_count": 29537,
+    "extracted_at": "2026-05-03T02:12:50.978059"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N2/N2-2017-07/N2-2017-07-真题.pdf",
+    "output_file": "extracted_text/N2/2017/2017.07_N2-2017-07-真题.txt",
+    "method": "ocr",
+    "char_count": 84750,
+    "extracted_at": "2026-05-03T02:13:26.765045"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N2/N2-2017-07/N2-2017-07-答案.pdf",
+    "output_file": "extracted_text/N2/2017/2017.07_N2-2017-07-答案.txt",
+    "method": "ocr",
+    "char_count": 29218,
+    "extracted_at": "2026-05-03T02:13:52.065105"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N2/N2-2017-12/N2-2017-12-真题.pdf",
+    "output_file": "extracted_text/N2/2017/2017.12_N2-2017-12-真题.txt",
+    "method": "ocr",
+    "char_count": 85535,
+    "extracted_at": "2026-05-03T02:14:29.251654"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N2/N2-2017-12/N2-2017-12-答案.pdf",
+    "output_file": "extracted_text/N2/2017/2017.12_N2-2017-12-答案.txt",
+    "method": "ocr",
+    "char_count": 32953,
+    "extracted_at": "2026-05-03T02:14:56.270157"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N2/N2-2018-07/N2-2018-07-真题.pdf",
+    "output_file": "extracted_text/N2/2018/2018.07_N2-2018-07-真题.txt",
+    "method": "ocr",
+    "char_count": 84628,
+    "extracted_at": "2026-05-03T02:15:33.199870"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N2/N2-2018-07/N2-2018-07-答案.pdf",
+    "output_file": "extracted_text/N2/2018/2018.07_N2-2018-07-答案.txt",
+    "method": "ocr",
+    "char_count": 25488,
+    "extracted_at": "2026-05-03T02:16:03.740542"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N2/N2-2018-12/N2-2018-12-真题.pdf",
+    "output_file": "extracted_text/N2/2018/2018.12_N2-2018-12-真题.txt",
+    "method": "ocr",
+    "char_count": 15462,
+    "extracted_at": "2026-05-03T02:16:19.087422"
+  },
+  {
+    "level": "N2",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N2/N2-2018-12/N2-2018-12-答案.pdf",
+    "output_file": "extracted_text/N2/2018/2018.12_N2-2018-12-答案.txt",
+    "method": "ocr",
+    "char_count": 24906,
+    "extracted_at": "2026-05-03T02:16:40.733743"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N2/N2-2019-07/N2-2019-07-真题.pdf",
+    "output_file": "extracted_text/N2/2019/2019.07_N2-2019-07-真题.txt",
+    "method": "ocr",
+    "char_count": 13181,
+    "extracted_at": "2026-05-03T02:16:55.771033"
+  },
+  {
+    "level": "N2",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N2/N2-2019-07/N2-2019-07-答案.pdf",
+    "output_file": "extracted_text/N2/2019/2019.07_N2-2019-07-答案.txt",
+    "method": "ocr",
+    "char_count": 25938,
+    "extracted_at": "2026-05-03T02:17:18.018671"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": null,
+    "source_file": "N2真题/n2 2010.12真题.pdf",
+    "output_file": "extracted_text/N2/2010/2010_n2 2010.12真题.txt",
+    "method": "ocr",
+    "char_count": 17343,
+    "extracted_at": "2026-05-03T02:17:39.806463"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": null,
+    "source_file": "N2真题/n2 2010.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2010/2010_n2 2010.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 25610,
+    "extracted_at": "2026-05-03T02:18:09.290923"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": null,
+    "source_file": "N2真题/n2 2010.7真题.pdf",
+    "output_file": "extracted_text/N2/2010/2010_n2 2010.7真题.txt",
+    "method": "ocr",
+    "char_count": 17286,
+    "extracted_at": "2026-05-03T02:18:28.324172"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": null,
+    "source_file": "N2真题/n2 2010.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2010/2010_n2 2010.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 23596,
+    "extracted_at": "2026-05-03T02:18:54.964478"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": null,
+    "source_file": "N2真题/n2 2011.12真题.pdf",
+    "output_file": "extracted_text/N2/2011/2011_n2 2011.12真题.txt",
+    "method": "ocr",
+    "char_count": 17161,
+    "extracted_at": "2026-05-03T02:19:14.247532"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": null,
+    "source_file": "N2真题/n2 2011.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2011/2011_n2 2011.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 22183,
+    "extracted_at": "2026-05-03T02:19:39.945545"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": null,
+    "source_file": "N2真题/n2 2011.7真题.pdf",
+    "output_file": "extracted_text/N2/2011/2011_n2 2011.7真题.txt",
+    "method": "ocr",
+    "char_count": 17119,
+    "extracted_at": "2026-05-03T02:19:59.155063"
+  },
+  {
+    "level": "N2",
+    "year": 2011,
+    "month": null,
+    "source_file": "N2真题/n2 2011.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2011/2011_n2 2011.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 21502,
+    "extracted_at": "2026-05-03T02:20:24.109256"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": null,
+    "source_file": "N2真题/n2 2012.12真题.pdf",
+    "output_file": "extracted_text/N2/2012/2012_n2 2012.12真题.txt",
+    "method": "ocr",
+    "char_count": 17274,
+    "extracted_at": "2026-05-03T02:20:43.217198"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": null,
+    "source_file": "N2真题/n2 2012.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2012/2012_n2 2012.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 23341,
+    "extracted_at": "2026-05-03T02:21:09.194712"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": null,
+    "source_file": "N2真题/n2 2012.7真题.pdf",
+    "output_file": "extracted_text/N2/2012/2012_n2 2012.7真题.txt",
+    "method": "ocr",
+    "char_count": 17313,
+    "extracted_at": "2026-05-03T02:21:27.607031"
+  },
+  {
+    "level": "N2",
+    "year": 2012,
+    "month": null,
+    "source_file": "N2真题/n2 2012.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2012/2012_n2 2012.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 22666,
+    "extracted_at": "2026-05-03T02:21:52.793752"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": null,
+    "source_file": "N2真题/n2 2013.12真题.pdf",
+    "output_file": "extracted_text/N2/2013/2013_n2 2013.12真题.txt",
+    "method": "ocr",
+    "char_count": 17097,
+    "extracted_at": "2026-05-03T02:22:11.897350"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": null,
+    "source_file": "N2真题/n2 2013.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2013/2013_n2 2013.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 23429,
+    "extracted_at": "2026-05-03T02:22:38.428271"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": null,
+    "source_file": "N2真题/n2 2013.7真题.pdf",
+    "output_file": "extracted_text/N2/2013/2013_n2 2013.7真题.txt",
+    "method": "ocr",
+    "char_count": 16752,
+    "extracted_at": "2026-05-03T02:22:57.118371"
+  },
+  {
+    "level": "N2",
+    "year": 2013,
+    "month": null,
+    "source_file": "N2真题/n2 2013.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2013/2013_n2 2013.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 22507,
+    "extracted_at": "2026-05-03T02:23:22.347770"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": null,
+    "source_file": "N2真题/n2 2014.12真题.pdf",
+    "output_file": "extracted_text/N2/2014/2014_n2 2014.12真题.txt",
+    "method": "ocr",
+    "char_count": 17723,
+    "extracted_at": "2026-05-03T02:23:42.051446"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": null,
+    "source_file": "N2真题/n2 2014.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2014/2014_n2 2014.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 26665,
+    "extracted_at": "2026-05-03T02:24:13.115832"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": null,
+    "source_file": "N2真题/n2 2014.7真题.pdf",
+    "output_file": "extracted_text/N2/2014/2014_n2 2014.7真题.txt",
+    "method": "ocr",
+    "char_count": 17421,
+    "extracted_at": "2026-05-03T02:24:32.600458"
+  },
+  {
+    "level": "N2",
+    "year": 2014,
+    "month": null,
+    "source_file": "N2真题/n2 2014.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2014/2014_n2 2014.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 24222,
+    "extracted_at": "2026-05-03T02:25:00.012105"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": null,
+    "source_file": "N2真题/n2 2015.12真题.pdf",
+    "output_file": "extracted_text/N2/2015/2015_n2 2015.12真题.txt",
+    "method": "ocr",
+    "char_count": 17365,
+    "extracted_at": "2026-05-03T02:25:19.259595"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": null,
+    "source_file": "N2真题/n2 2015.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2015/2015_n2 2015.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 24309,
+    "extracted_at": "2026-05-03T02:25:47.241898"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": null,
+    "source_file": "N2真题/n2 2015.7真题.pdf",
+    "output_file": "extracted_text/N2/2015/2015_n2 2015.7真题.txt",
+    "method": "ocr",
+    "char_count": 17672,
+    "extracted_at": "2026-05-03T02:26:06.874692"
+  },
+  {
+    "level": "N2",
+    "year": 2015,
+    "month": null,
+    "source_file": "N2真题/n2 2015.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2015/2015_n2 2015.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 26719,
+    "extracted_at": "2026-05-03T02:26:37.962107"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": null,
+    "source_file": "N2真题/n2 2016.12真题.pdf",
+    "output_file": "extracted_text/N2/2016/2016_n2 2016.12真题.txt",
+    "method": "ocr",
+    "char_count": 17717,
+    "extracted_at": "2026-05-03T02:26:57.798713"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": null,
+    "source_file": "N2真题/n2 2016.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2016/2016_n2 2016.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 31201,
+    "extracted_at": "2026-05-03T02:27:33.756155"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": null,
+    "source_file": "N2真题/n2 2016.7真题.pdf",
+    "output_file": "extracted_text/N2/2016/2016_n2 2016.7真题.txt",
+    "method": "ocr",
+    "char_count": 17858,
+    "extracted_at": "2026-05-03T02:27:53.532420"
+  },
+  {
+    "level": "N2",
+    "year": 2016,
+    "month": null,
+    "source_file": "N2真题/n2 2016.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2016/2016_n2 2016.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 28126,
+    "extracted_at": "2026-05-03T02:28:26.682246"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": null,
+    "source_file": "N2真题/n2 2017.12真题.pdf",
+    "output_file": "extracted_text/N2/2017/2017_n2 2017.12真题.txt",
+    "method": "ocr",
+    "char_count": 18849,
+    "extracted_at": "2026-05-03T02:28:47.982095"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": null,
+    "source_file": "N2真题/n2 2017.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2017/2017_n2 2017.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 23588,
+    "extracted_at": "2026-05-03T02:29:15.452070"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": null,
+    "source_file": "N2真题/n2 2017.7真题_w.pdf",
+    "output_file": "extracted_text/N2/2017/2017_n2 2017.7真题_w.txt",
+    "method": "ocr",
+    "char_count": 18911,
+    "extracted_at": "2026-05-03T02:29:36.683076"
+  },
+  {
+    "level": "N2",
+    "year": 2017,
+    "month": null,
+    "source_file": "N2真题/n2 2017.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N2/2017/2017_n2 2017.7解析+听力原文+答案.txt",
+    "method": "text",
+    "char_count": 39493,
+    "extracted_at": "2026-05-03T02:29:36.762124"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N2/2010.07/词汇语法阅读/文字解析.pdf",
+    "output_file": "extracted_text/N2/2010/2010.07_文字解析.txt",
+    "method": "text",
+    "char_count": 4332,
+    "extracted_at": "2026-05-03T02:29:36.781680"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N2/2010.07/词汇语法阅读/语法部分解析.pdf",
+    "output_file": "extracted_text/N2/2010/2010.07_语法部分解析.txt",
+    "method": "text",
+    "char_count": 6527,
+    "extracted_at": "2026-05-03T02:29:36.802079"
+  },
+  {
+    "level": "N2",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N2/2010.07/词汇语法阅读/读解解析.pdf",
+    "output_file": "extracted_text/N2/2010/2010.07_读解解析.txt",
+    "method": "text",
+    "char_count": 2833,
+    "extracted_at": "2026-05-03T02:29:36.814133"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N3真题/1. 真题 2017年12月 N3.pdf",
+    "output_file": "extracted_text/N3/2017/2017.12_1. 真题 2017年12月 N3.txt",
+    "method": "ocr",
+    "char_count": 16827,
+    "extracted_at": "2026-05-03T02:29:52.736280"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N3真题/1. 真题 2018年07月 N3.pdf",
+    "output_file": "extracted_text/N3/2018/2018.07_1. 真题 2018年07月 N3.txt",
+    "method": "ocr",
+    "char_count": 15150,
+    "extracted_at": "2026-05-03T02:30:07.278840"
+  },
+  {
+    "level": "N3",
+    "year": 1992,
+    "month": null,
+    "source_file": "N3/1992/1992年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/1992/1992_1992年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6254,
+    "extracted_at": "2026-05-03T02:30:07.295396"
+  },
+  {
+    "level": "N3",
+    "year": 1992,
+    "month": null,
+    "source_file": "N3/1992/1992年真题及答案/1992年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1992/1992_1992年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3905,
+    "extracted_at": "2026-05-03T02:30:07.308626"
+  },
+  {
+    "level": "N3",
+    "year": 1992,
+    "month": null,
+    "source_file": "N3/1992/1992年真题及答案/1992年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1992/1992_1992年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4494,
+    "extracted_at": "2026-05-03T02:30:07.321356"
+  },
+  {
+    "level": "N3",
+    "year": 1992,
+    "month": null,
+    "source_file": "N3/1992/1992年真题及答案/1992能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1992/1992_1992能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 584,
+    "extracted_at": "2026-05-03T02:30:07.864791"
+  },
+  {
+    "level": "N3",
+    "year": 1993,
+    "month": null,
+    "source_file": "N3/1993/1993年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/1993/1993_1993年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 7161,
+    "extracted_at": "2026-05-03T02:30:07.884948"
+  },
+  {
+    "level": "N3",
+    "year": 1993,
+    "month": null,
+    "source_file": "N3/1993/1993年真题及答案/1993年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1993/1993_1993年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3931,
+    "extracted_at": "2026-05-03T02:30:07.897347"
+  },
+  {
+    "level": "N3",
+    "year": 1993,
+    "month": null,
+    "source_file": "N3/1993/1993年真题及答案/1993年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1993/1993_1993年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 5297,
+    "extracted_at": "2026-05-03T02:30:07.910496"
+  },
+  {
+    "level": "N3",
+    "year": 1993,
+    "month": null,
+    "source_file": "N3/1993/1993年真题及答案/1993能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1993/1993_1993能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 609,
+    "extracted_at": "2026-05-03T02:30:08.473996"
+  },
+  {
+    "level": "N3",
+    "year": 1994,
+    "month": null,
+    "source_file": "N3/1994/1994 3级听力原文.pdf",
+    "output_file": "extracted_text/N3/1994/1994_1994 3级听力原文.txt",
+    "method": "text",
+    "char_count": 7337,
+    "extracted_at": "2026-05-03T02:30:08.496535"
+  },
+  {
+    "level": "N3",
+    "year": 1994,
+    "month": null,
+    "source_file": "N3/1994/1994年真题及答案/1994年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1994/1994_1994年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3771,
+    "extracted_at": "2026-05-03T02:30:08.510827"
+  },
+  {
+    "level": "N3",
+    "year": 1994,
+    "month": null,
+    "source_file": "N3/1994/1994年真题及答案/1994年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1994/1994_1994年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4574,
+    "extracted_at": "2026-05-03T02:30:08.523922"
+  },
+  {
+    "level": "N3",
+    "year": 1994,
+    "month": null,
+    "source_file": "N3/1994/1994年真题及答案/1994能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1994/1994_1994能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 522,
+    "extracted_at": "2026-05-03T02:30:09.048294"
+  },
+  {
+    "level": "N3",
+    "year": 1995,
+    "month": null,
+    "source_file": "N3/1995/19953级听力原文.pdf",
+    "output_file": "extracted_text/N3/1995/1995_19953级听力原文.txt",
+    "method": "text",
+    "char_count": 8254,
+    "extracted_at": "2026-05-03T02:30:09.069423"
+  },
+  {
+    "level": "N3",
+    "year": 1995,
+    "month": null,
+    "source_file": "N3/1995/1995年真题及答案/1995年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1995/1995_1995年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3819,
+    "extracted_at": "2026-05-03T02:30:09.081339"
+  },
+  {
+    "level": "N3",
+    "year": 1995,
+    "month": null,
+    "source_file": "N3/1995/1995年真题及答案/1995年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1995/1995_1995年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 5166,
+    "extracted_at": "2026-05-03T02:30:09.094471"
+  },
+  {
+    "level": "N3",
+    "year": 1995,
+    "month": null,
+    "source_file": "N3/1995/1995年真题及答案/1995能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1995/1995_1995能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 538,
+    "extracted_at": "2026-05-03T02:30:09.719086"
+  },
+  {
+    "level": "N3",
+    "year": 1996,
+    "month": null,
+    "source_file": "N3/1996/1996听力原文.pdf",
+    "output_file": "extracted_text/N3/1996/1996_1996听力原文.txt",
+    "method": "text",
+    "char_count": 7859,
+    "extracted_at": "2026-05-03T02:30:09.737416"
+  },
+  {
+    "level": "N3",
+    "year": 1996,
+    "month": null,
+    "source_file": "N3/1996/1996年真题及答案/1996年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1996/1996_1996年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3851,
+    "extracted_at": "2026-05-03T02:30:09.750422"
+  },
+  {
+    "level": "N3",
+    "year": 1996,
+    "month": null,
+    "source_file": "N3/1996/1996年真题及答案/1996年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1996/1996_1996年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4414,
+    "extracted_at": "2026-05-03T02:30:09.762728"
+  },
+  {
+    "level": "N3",
+    "year": 1996,
+    "month": null,
+    "source_file": "N3/1996/1996年真题及答案/1996能力考3级.pdf",
+    "output_file": "extracted_text/N3/1996/1996_1996能力考3级.txt",
+    "method": "ocr",
+    "char_count": 696,
+    "extracted_at": "2026-05-03T02:30:10.405695"
+  },
+  {
+    "level": "N3",
+    "year": 1997,
+    "month": null,
+    "source_file": "N3/1997/1997年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/1997/1997_1997年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 4850,
+    "extracted_at": "2026-05-03T02:30:10.421602"
+  },
+  {
+    "level": "N3",
+    "year": 1997,
+    "month": null,
+    "source_file": "N3/1997/1997年真题及答案/1997年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1997/1997_1997年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3962,
+    "extracted_at": "2026-05-03T02:30:10.433282"
+  },
+  {
+    "level": "N3",
+    "year": 1997,
+    "month": null,
+    "source_file": "N3/1997/1997年真题及答案/1997年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1997/1997_1997年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 7699,
+    "extracted_at": "2026-05-03T02:30:10.450649"
+  },
+  {
+    "level": "N3",
+    "year": 1997,
+    "month": null,
+    "source_file": "N3/1997/1997年真题及答案/1997能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1997/1997_1997能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 515,
+    "extracted_at": "2026-05-03T02:30:11.185314"
+  },
+  {
+    "level": "N3",
+    "year": 1998,
+    "month": null,
+    "source_file": "N3/1998/1998年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/1998/1998_1998年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6805,
+    "extracted_at": "2026-05-03T02:30:11.202112"
+  },
+  {
+    "level": "N3",
+    "year": 1998,
+    "month": null,
+    "source_file": "N3/1998/1998真题加答案/1998年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1998/1998_1998年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 4198,
+    "extracted_at": "2026-05-03T02:30:11.214541"
+  },
+  {
+    "level": "N3",
+    "year": 1998,
+    "month": null,
+    "source_file": "N3/1998/1998真题加答案/1998年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1998/1998_1998年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4736,
+    "extracted_at": "2026-05-03T02:30:11.227270"
+  },
+  {
+    "level": "N3",
+    "year": 1998,
+    "month": null,
+    "source_file": "N3/1998/1998真题加答案/1998能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1998/1998_1998能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 515,
+    "extracted_at": "2026-05-03T02:30:11.945282"
+  },
+  {
+    "level": "N3",
+    "year": 1999,
+    "month": null,
+    "source_file": "N3/1999/1999年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/1999/1999_1999年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6868,
+    "extracted_at": "2026-05-03T02:30:11.962054"
+  },
+  {
+    "level": "N3",
+    "year": 1999,
+    "month": null,
+    "source_file": "N3/1999/1999年真题加答案/1999年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/1999/1999_1999年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3971,
+    "extracted_at": "2026-05-03T02:30:11.975984"
+  },
+  {
+    "level": "N3",
+    "year": 1999,
+    "month": null,
+    "source_file": "N3/1999/1999年真题加答案/1999年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/1999/1999_1999年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 5199,
+    "extracted_at": "2026-05-03T02:30:11.989215"
+  },
+  {
+    "level": "N3",
+    "year": 1999,
+    "month": null,
+    "source_file": "N3/1999/1999年真题加答案/1999能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/1999/1999_1999能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 616,
+    "extracted_at": "2026-05-03T02:30:12.906938"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N3真题/2. 答案 + 解析 2017年12月  N3.pdf",
+    "output_file": "extracted_text/N3/2017/2017.12_2. 答案 + 解析 2017年12月  N3.txt",
+    "method": "text",
+    "char_count": 2369,
+    "extracted_at": "2026-05-03T02:30:12.954350"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N3真题/2. 答案和解析 2018年07月 N3.pdf",
+    "output_file": "extracted_text/N3/2018/2018.07_2. 答案和解析 2018年07月 N3.txt",
+    "method": "text",
+    "char_count": 11313,
+    "extracted_at": "2026-05-03T02:30:12.989208"
+  },
+  {
+    "level": "N3",
+    "year": 2000,
+    "month": null,
+    "source_file": "N3/2000/2000年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2000/2000_2000年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6746,
+    "extracted_at": "2026-05-03T02:30:13.007826"
+  },
+  {
+    "level": "N3",
+    "year": 2000,
+    "month": null,
+    "source_file": "N3/2000/2000年真题加答案/2000年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2000/2000_2000年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 4001,
+    "extracted_at": "2026-05-03T02:30:13.020341"
+  },
+  {
+    "level": "N3",
+    "year": 2000,
+    "month": null,
+    "source_file": "N3/2000/2000年真题加答案/2000年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2000/2000_2000年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4953,
+    "extracted_at": "2026-05-03T02:30:13.032824"
+  },
+  {
+    "level": "N3",
+    "year": 2000,
+    "month": null,
+    "source_file": "N3/2000/2000年真题加答案/2000能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2000/2000_2000能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 363,
+    "extracted_at": "2026-05-03T02:30:13.519770"
+  },
+  {
+    "level": "N3",
+    "year": 2001,
+    "month": null,
+    "source_file": "N3/2001/2001年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2001/2001_2001年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6152,
+    "extracted_at": "2026-05-03T02:30:13.538112"
+  },
+  {
+    "level": "N3",
+    "year": 2001,
+    "month": null,
+    "source_file": "N3/2001/2001年真题加答案/2001年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2001/2001_2001年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3802,
+    "extracted_at": "2026-05-03T02:30:13.552627"
+  },
+  {
+    "level": "N3",
+    "year": 2001,
+    "month": null,
+    "source_file": "N3/2001/2001年真题加答案/2001年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2001/2001_2001年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4606,
+    "extracted_at": "2026-05-03T02:30:13.564802"
+  },
+  {
+    "level": "N3",
+    "year": 2001,
+    "month": null,
+    "source_file": "N3/2001/2001年真题加答案/2001能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2001/2001_2001能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 378,
+    "extracted_at": "2026-05-03T02:30:14.046566"
+  },
+  {
+    "level": "N3",
+    "year": 2002,
+    "month": null,
+    "source_file": "N3/2002/2002年日语三级真题及答案.pdf",
+    "output_file": "extracted_text/N3/2002/2002_2002年日语三级真题及答案.txt",
+    "method": "text",
+    "char_count": 15857,
+    "extracted_at": "2026-05-03T02:30:14.072015"
+  },
+  {
+    "level": "N3",
+    "year": 2003,
+    "month": null,
+    "source_file": "N3/2003/2003年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2003/2003_2003年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 3525,
+    "extracted_at": "2026-05-03T02:30:14.086165"
+  },
+  {
+    "level": "N3",
+    "year": 2003,
+    "month": null,
+    "source_file": "N3/2003/2003真题加答案/2003年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2003/2003_2003年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3739,
+    "extracted_at": "2026-05-03T02:30:14.098350"
+  },
+  {
+    "level": "N3",
+    "year": 2003,
+    "month": null,
+    "source_file": "N3/2003/2003真题加答案/2003年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2003/2003_2003年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4984,
+    "extracted_at": "2026-05-03T02:30:14.110792"
+  },
+  {
+    "level": "N3",
+    "year": 2003,
+    "month": null,
+    "source_file": "N3/2003/2003真题加答案/2003能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2003/2003_2003能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 504,
+    "extracted_at": "2026-05-03T02:30:14.590528"
+  },
+  {
+    "level": "N3",
+    "year": 2004,
+    "month": null,
+    "source_file": "N3/2004/2004年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2004/2004_2004年日语能力考试3级真题-听力.txt",
+    "method": "ocr",
+    "char_count": 2489,
+    "extracted_at": "2026-05-03T02:30:18.919271"
+  },
+  {
+    "level": "N3",
+    "year": 2004,
+    "month": null,
+    "source_file": "N3/2004/2004年真题加答案/2004年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2004/2004_2004年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3955,
+    "extracted_at": "2026-05-03T02:30:18.931814"
+  },
+  {
+    "level": "N3",
+    "year": 2004,
+    "month": null,
+    "source_file": "N3/2004/2004年真题加答案/2004年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2004/2004_2004年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4580,
+    "extracted_at": "2026-05-03T02:30:18.945800"
+  },
+  {
+    "level": "N3",
+    "year": 2004,
+    "month": null,
+    "source_file": "N3/2004/2004年真题加答案/2004能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2004/2004_2004能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 666,
+    "extracted_at": "2026-05-03T02:30:19.455480"
+  },
+  {
+    "level": "N3",
+    "year": 2005,
+    "month": null,
+    "source_file": "N3/2005/2005年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2005/2005_2005年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 6276,
+    "extracted_at": "2026-05-03T02:30:19.474290"
+  },
+  {
+    "level": "N3",
+    "year": 2005,
+    "month": null,
+    "source_file": "N3/2005/2005年真题加答案/2005年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2005/2005_2005年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3690,
+    "extracted_at": "2026-05-03T02:30:19.485751"
+  },
+  {
+    "level": "N3",
+    "year": 2005,
+    "month": null,
+    "source_file": "N3/2005/2005年真题加答案/2005年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2005/2005_2005年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4216,
+    "extracted_at": "2026-05-03T02:30:19.497466"
+  },
+  {
+    "level": "N3",
+    "year": 2005,
+    "month": null,
+    "source_file": "N3/2005/2005年真题加答案/2005能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2005/2005_2005能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 549,
+    "extracted_at": "2026-05-03T02:30:19.979527"
+  },
+  {
+    "level": "N3",
+    "year": 2006,
+    "month": null,
+    "source_file": "N3/2006/2006年日语能力考试3级真题-听力.pdf",
+    "output_file": "extracted_text/N3/2006/2006_2006年日语能力考试3级真题-听力.txt",
+    "method": "text",
+    "char_count": 5639,
+    "extracted_at": "2026-05-03T02:30:19.996273"
+  },
+  {
+    "level": "N3",
+    "year": 2006,
+    "month": null,
+    "source_file": "N3/2006/2006年真题加答案/2006年日语能力考试3级真题-文字词汇.pdf",
+    "output_file": "extracted_text/N3/2006/2006_2006年日语能力考试3级真题-文字词汇.txt",
+    "method": "text",
+    "char_count": 3961,
+    "extracted_at": "2026-05-03T02:30:20.008209"
+  },
+  {
+    "level": "N3",
+    "year": 2006,
+    "month": null,
+    "source_file": "N3/2006/2006年真题加答案/2006年日语能力考试3级真题-读解文法.pdf",
+    "output_file": "extracted_text/N3/2006/2006_2006年日语能力考试3级真题-读解文法.txt",
+    "method": "text",
+    "char_count": 4724,
+    "extracted_at": "2026-05-03T02:30:20.020646"
+  },
+  {
+    "level": "N3",
+    "year": 2007,
+    "month": null,
+    "source_file": "N3/2007/2007年真题加答案/2007年日语能力考试3级真题.pdf",
+    "output_file": "extracted_text/N3/2007/2007_2007年日语能力考试3级真题.txt",
+    "method": "text",
+    "char_count": 21319,
+    "extracted_at": "2026-05-03T02:30:20.094060"
+  },
+  {
+    "level": "N3",
+    "year": 2007,
+    "month": null,
+    "source_file": "N3/2007/2007年真题加答案/2007能力考3级答案.pdf",
+    "output_file": "extracted_text/N3/2007/2007_2007能力考3级答案.txt",
+    "method": "ocr",
+    "char_count": 468,
+    "extracted_at": "2026-05-03T02:30:20.938476"
+  },
+  {
+    "level": "N3",
+    "year": 2008,
+    "month": null,
+    "source_file": "N3/2008/2008年真题加答案/2008n3真题.pdf",
+    "output_file": "extracted_text/N3/2008/2008_2008n3真题.txt",
+    "method": "text",
+    "char_count": 16537,
+    "extracted_at": "2026-05-03T02:30:20.967820"
+  },
+  {
+    "level": "N3",
+    "year": 2008,
+    "month": null,
+    "source_file": "N3/2008/2008年日语三级听力原文.pdf",
+    "output_file": "extracted_text/N3/2008/2008_2008年日语三级听力原文.txt",
+    "method": "text",
+    "char_count": 6469,
+    "extracted_at": "2026-05-03T02:30:20.980985"
+  },
+  {
+    "level": "N3",
+    "year": 2009,
+    "month": null,
+    "source_file": "N3/2009/真题及答案/2009年N3真题及答案.pdf",
+    "output_file": "extracted_text/N3/2009/2009_2009年N3真题及答案.txt",
+    "method": "text",
+    "char_count": 25613,
+    "extracted_at": "2026-05-03T02:30:21.021303"
+  },
+  {
+    "level": "N3",
+    "year": 2009,
+    "month": null,
+    "source_file": "N3/2009/2009年听力原文.pdf",
+    "output_file": "extracted_text/N3/2009/2009_2009年听力原文.txt",
+    "method": "text",
+    "char_count": 5734,
+    "extracted_at": "2026-05-03T02:30:21.033125"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N3/2010.12/2010年12月N3听解原文.pdf",
+    "output_file": "extracted_text/N3/2010/2010.12_2010年12月N3听解原文.txt",
+    "method": "text",
+    "char_count": 5854,
+    "extracted_at": "2026-05-03T02:30:21.051749"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": 12,
+    "source_file": "N3/2010.12/2010.12真题及答案/2010年12月日语能力测试N3真题+答案.pdf",
+    "output_file": "extracted_text/N3/2010/2010.12_2010年12月日语能力测试N3真题+答案.txt",
+    "method": "text",
+    "char_count": 19459,
+    "extracted_at": "2026-05-03T02:30:21.085246"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N3/2010.7/2010年7月N3听力原文.pdf",
+    "output_file": "extracted_text/N3/2010/2010.07_2010年7月N3听力原文.txt",
+    "method": "text",
+    "char_count": 5470,
+    "extracted_at": "2026-05-03T02:30:21.097214"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N3/2010.7/2010年7月日本语能力考试N3真题答案解析.pdf",
+    "output_file": "extracted_text/N3/2010/2010.07_2010年7月日本语能力考试N3真题答案解析.txt",
+    "method": "text",
+    "char_count": 10644,
+    "extracted_at": "2026-05-03T02:30:21.128240"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": 7,
+    "source_file": "N3/2010.7/2010年7月真题.pdf",
+    "output_file": "extracted_text/N3/2010/2010.07_2010年7月真题.txt",
+    "method": "text",
+    "char_count": 11172,
+    "extracted_at": "2026-05-03T02:30:21.172360"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N3真题/2018年12月N3考级真题答案解析.pdf",
+    "output_file": "extracted_text/N3/2018/2018.12_2018年12月N3考级真题答案解析.txt",
+    "method": "ocr",
+    "char_count": 39947,
+    "extracted_at": "2026-05-03T02:30:58.444946"
+  },
+  {
+    "level": "N3",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N3/2019.12/2019.12答案.pdf",
+    "output_file": "extracted_text/N3/2019/2019.12_2019.12答案.txt",
+    "method": "ocr",
+    "char_count": 705,
+    "extracted_at": "2026-05-03T02:30:59.825366"
+  },
+  {
+    "level": "N3",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N3/2019.12/2019年12月N3听力原文.pdf",
+    "output_file": "extracted_text/N3/2019/2019.12_2019年12月N3听力原文.txt",
+    "method": "text",
+    "char_count": 6183,
+    "extracted_at": "2026-05-03T02:30:59.852329"
+  },
+  {
+    "level": "N3",
+    "year": 2019,
+    "month": 12,
+    "source_file": "N3/2019.12/2019年12月N3真题 (2).pdf",
+    "output_file": "extracted_text/N3/2019/2019.12_2019年12月N3真题 (2).txt",
+    "method": "text",
+    "char_count": 4430,
+    "extracted_at": "2026-05-03T02:30:59.903276"
+  },
+  {
+    "level": "N3",
+    "year": 2020,
+    "month": null,
+    "source_file": "N3/2020/2020-日语N3试卷-附答案.pdf",
+    "output_file": "extracted_text/N3/2020/2020_2020-日语N3试卷-附答案.txt",
+    "method": "ocr",
+    "char_count": 9942,
+    "extracted_at": "2026-05-03T02:31:10.571069"
+  },
+  {
+    "level": "N3",
+    "year": 2020,
+    "month": 12,
+    "source_file": "N3/2020/2020年12月日本語能力試験N3真题.pdf",
+    "output_file": "extracted_text/N3/2020/2020.12_2020年12月日本語能力試験N3真题.txt",
+    "method": "text",
+    "char_count": 4510,
+    "extracted_at": "2026-05-03T02:31:10.594505"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N3真题/21年12/2021年12月N3真题.pdf",
+    "output_file": "extracted_text/N3/2021/2021.12_2021年12月N3真题.txt",
+    "method": "ocr",
+    "char_count": 12202,
+    "extracted_at": "2026-05-03T02:31:38.113048"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N3真题/21年12/2021年12月N3答案与解析.pdf",
+    "output_file": "extracted_text/N3/2021/2021.12_2021年12月N3答案与解析.txt",
+    "method": "text",
+    "char_count": 16322,
+    "extracted_at": "2026-05-03T02:31:38.147648"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N3真题/2021年7月N3真题/2021年7月N3-听力原文.pdf",
+    "output_file": "extracted_text/N3/2021/2021.07_2021年7月N3-听力原文.txt",
+    "method": "ocr",
+    "char_count": 7470,
+    "extracted_at": "2026-05-03T02:31:50.074879"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N3真题/2021年7月N3真题/2021年7月N3-真题（全）.pdf",
+    "output_file": "extracted_text/N3/2021/2021.07_2021年7月N3-真题（全）.txt",
+    "method": "ocr",
+    "char_count": 14942,
+    "extracted_at": "2026-05-03T02:32:23.703870"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N3真题/2021年7月N3真题/2021年7月N3-解析.pdf",
+    "output_file": "extracted_text/N3/2021/2021.07_2021年7月N3-解析.txt",
+    "method": "ocr",
+    "char_count": 10958,
+    "extracted_at": "2026-05-03T02:32:40.575834"
+  },
+  {
+    "level": "N3",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N3/2021.7/2021年7月N3真题.pdf",
+    "output_file": "extracted_text/N3/2021/2021.07_2021年7月N3真题.txt",
+    "method": "ocr",
+    "char_count": 15003,
+    "extracted_at": "2026-05-03T02:33:16.446348"
+  },
+  {
+    "level": "N3",
+    "year": 2022,
+    "month": 7,
+    "source_file": "N3真题/22年7月/2022年7月N3真题及答案.pdf",
+    "output_file": "extracted_text/N3/2022/2022.07_2022年7月N3真题及答案.txt",
+    "method": "ocr",
+    "char_count": 13876,
+    "extracted_at": "2026-05-03T02:33:37.651649"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N3真题/23.12/2023年12月日语N3答案（含听力原文）.pdf",
+    "output_file": "extracted_text/N3/2023/2023.12_2023年12月日语N3答案（含听力原文）.txt",
+    "method": "text",
+    "char_count": 8794,
+    "extracted_at": "2026-05-03T02:33:37.681874"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N3真题/23.7/2023年7月N3答案+解析+听力原文2.pdf",
+    "output_file": "extracted_text/N3/2023/2023.07_2023年7月N3答案+解析+听力原文2.txt",
+    "method": "ocr",
+    "char_count": 15899,
+    "extracted_at": "2026-05-03T02:34:23.693733"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N3真题/23.7/2023年7月N3答案及解析.pdf",
+    "output_file": "extracted_text/N3/2023/2023.07_2023年7月N3答案及解析.txt",
+    "method": "text",
+    "char_count": 10352,
+    "extracted_at": "2026-05-03T02:34:23.717815"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N3真题/3. 听力原文 2017年12月 N3.pdf",
+    "output_file": "extracted_text/N3/2017/2017.12_3. 听力原文 2017年12月 N3.txt",
+    "method": "text",
+    "char_count": 5777,
+    "extracted_at": "2026-05-03T02:34:23.763066"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N3真题/3. 听力原文 2018年07月 N3.pdf",
+    "output_file": "extracted_text/N3/2018/2018.07_3. 听力原文 2018年07月 N3.txt",
+    "method": "text",
+    "char_count": 7105,
+    "extracted_at": "2026-05-03T02:34:23.781323"
+  },
+  {
+    "level": "N3",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N3/N3 12-2022/Answer N3 T12-2022.pdf",
+    "output_file": "extracted_text/N3/2022/2022.12_Answer N3 T12-2022.txt",
+    "method": "ocr",
+    "char_count": 634,
+    "extracted_at": "2026-05-03T02:34:25.760145"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N3/N3 12-2023/Answer N3 T12-2023.pdf",
+    "output_file": "extracted_text/N3/2023/2023.12_Answer N3 T12-2023.txt",
+    "method": "text",
+    "char_count": 3121,
+    "extracted_at": "2026-05-03T02:34:25.790664"
+  },
+  {
+    "level": "N3",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N3/N3 12-2022/Listening Script N3 T12-2022.pdf",
+    "output_file": "extracted_text/N3/2022/2022.12_Listening Script N3 T12-2022.txt",
+    "method": "ocr",
+    "char_count": 12517,
+    "extracted_at": "2026-05-03T02:34:41.053468"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": null,
+    "source_file": "N3真题/N3 2010.7真题.pdf",
+    "output_file": "extracted_text/N3/2010/2010_N3 2010.7真题.txt",
+    "method": "ocr",
+    "char_count": 13405,
+    "extracted_at": "2026-05-03T02:34:55.317416"
+  },
+  {
+    "level": "N3",
+    "year": 2010,
+    "month": null,
+    "source_file": "N3真题/N3 2010.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2010/2010_N3 2010.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 19407,
+    "extracted_at": "2026-05-03T02:35:15.586638"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": null,
+    "source_file": "N3真题/N3 2011.12真题.pdf",
+    "output_file": "extracted_text/N3/2011/2011_N3 2011.12真题.txt",
+    "method": "ocr",
+    "char_count": 13200,
+    "extracted_at": "2026-05-03T02:35:29.816921"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": null,
+    "source_file": "N3真题/N3 2011.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2011/2011_N3 2011.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 18499,
+    "extracted_at": "2026-05-03T02:35:49.507497"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": null,
+    "source_file": "N3真题/N3 2011.7真题.pdf",
+    "output_file": "extracted_text/N3/2011/2011_N3 2011.7真题.txt",
+    "method": "ocr",
+    "char_count": 13410,
+    "extracted_at": "2026-05-03T02:36:03.986137"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": null,
+    "source_file": "N3真题/N3 2011.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2011/2011_N3 2011.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 18968,
+    "extracted_at": "2026-05-03T02:36:24.499984"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": null,
+    "source_file": "N3真题/N3 2012.12真题.pdf",
+    "output_file": "extracted_text/N3/2012/2012_N3 2012.12真题.txt",
+    "method": "ocr",
+    "char_count": 13533,
+    "extracted_at": "2026-05-03T02:36:39.015283"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": null,
+    "source_file": "N3真题/N3 2012.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2012/2012_N3 2012.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20003,
+    "extracted_at": "2026-05-03T02:37:00.866267"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": null,
+    "source_file": "N3真题/N3 2012.7真题.pdf",
+    "output_file": "extracted_text/N3/2012/2012_N3 2012.7真题.txt",
+    "method": "ocr",
+    "char_count": 12867,
+    "extracted_at": "2026-05-03T02:37:14.606138"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": null,
+    "source_file": "N3真题/N3 2012.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2012/2012_N3 2012.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20221,
+    "extracted_at": "2026-05-03T02:37:36.726287"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": null,
+    "source_file": "N3真题/N3 2013.12真题.pdf",
+    "output_file": "extracted_text/N3/2013/2013_N3 2013.12真题.txt",
+    "method": "ocr",
+    "char_count": 13629,
+    "extracted_at": "2026-05-03T02:37:51.616734"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": null,
+    "source_file": "N3真题/N3 2013.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2013/2013_N3 2013.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 19371,
+    "extracted_at": "2026-05-03T02:38:13.622852"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": null,
+    "source_file": "N3真题/N3 2013.7真题.pdf",
+    "output_file": "extracted_text/N3/2013/2013_N3 2013.7真题.txt",
+    "method": "ocr",
+    "char_count": 13454,
+    "extracted_at": "2026-05-03T02:38:28.041587"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": null,
+    "source_file": "N3真题/N3 2013.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2013/2013_N3 2013.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20350,
+    "extracted_at": "2026-05-03T02:38:50.788778"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": null,
+    "source_file": "N3真题/N3 2014.12真题.pdf",
+    "output_file": "extracted_text/N3/2014/2014_N3 2014.12真题.txt",
+    "method": "ocr",
+    "char_count": 13366,
+    "extracted_at": "2026-05-03T02:39:05.318463"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": null,
+    "source_file": "N3真题/N3 2014.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2014/2014_N3 2014.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20822,
+    "extracted_at": "2026-05-03T02:39:28.871431"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": null,
+    "source_file": "N3真题/N3 2014.7真题.pdf",
+    "output_file": "extracted_text/N3/2014/2014_N3 2014.7真题.txt",
+    "method": "ocr",
+    "char_count": 13917,
+    "extracted_at": "2026-05-03T02:39:43.605021"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": null,
+    "source_file": "N3真题/N3 2014.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2014/2014_N3 2014.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 19788,
+    "extracted_at": "2026-05-03T02:40:06.108390"
+  },
+  {
+    "level": "N3",
+    "year": 2015,
+    "month": null,
+    "source_file": "N3真题/N3 2015.12真题.pdf",
+    "output_file": "extracted_text/N3/2015/2015_N3 2015.12真题.txt",
+    "method": "ocr",
+    "char_count": 13771,
+    "extracted_at": "2026-05-03T02:40:21.041814"
+  },
+  {
+    "level": "N3",
+    "year": 2015,
+    "month": null,
+    "source_file": "N3真题/N3 2015.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2015/2015_N3 2015.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20465,
+    "extracted_at": "2026-05-03T02:40:44.012169"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": null,
+    "source_file": "N3真题/N3 2016.12真题.pdf",
+    "output_file": "extracted_text/N3/2016/2016_N3 2016.12真题.txt",
+    "method": "ocr",
+    "char_count": 14409,
+    "extracted_at": "2026-05-03T02:40:59.705780"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": null,
+    "source_file": "N3真题/N3 2016.12解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2016/2016_N3 2016.12解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 23174,
+    "extracted_at": "2026-05-03T02:41:25.743555"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": null,
+    "source_file": "N3真题/N3 2016.7真题.pdf",
+    "output_file": "extracted_text/N3/2016/2016_N3 2016.7真题.txt",
+    "method": "ocr",
+    "char_count": 14344,
+    "extracted_at": "2026-05-03T02:41:39.929446"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": null,
+    "source_file": "N3真题/N3 2016.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2016/2016_N3 2016.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 22983,
+    "extracted_at": "2026-05-03T02:42:05.889190"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": null,
+    "source_file": "N3真题/N3 2017.7解析+听力原文+答案.pdf",
+    "output_file": "extracted_text/N3/2017/2017_N3 2017.7解析+听力原文+答案.txt",
+    "method": "ocr",
+    "char_count": 20334,
+    "extracted_at": "2026-05-03T02:42:28.332813"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N3/N3 12-2023/N3 Listening Script T12-2023.pdf",
+    "output_file": "extracted_text/N3/2023/2023.12_N3 Listening Script T12-2023.txt",
+    "method": "text",
+    "char_count": 6188,
+    "extracted_at": "2026-05-03T02:42:31.294583"
+  },
+  {
+    "level": "N3",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N3/N3 12-2022/N3 Test T12-2022 Final Version.pdf",
+    "output_file": "extracted_text/N3/2022/2022.12_N3 Test T12-2022 Final Version.txt",
+    "method": "text",
+    "char_count": 14061,
+    "extracted_at": "2026-05-03T02:42:31.387042"
+  },
+  {
+    "level": "N3",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N3/N3 12-2023/N3 Test T12-2023.pdf",
+    "output_file": "extracted_text/N3/2023/2023.12_N3 Test T12-2023.txt",
+    "method": "ocr",
+    "char_count": 24378,
+    "extracted_at": "2026-05-03T02:43:26.381151"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N3/N3-2011-07/N3-2011-07-真题.pdf",
+    "output_file": "extracted_text/N3/2011/2011.07_N3-2011-07-真题.txt",
+    "method": "ocr",
+    "char_count": 66386,
+    "extracted_at": "2026-05-03T02:43:53.182874"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": 7,
+    "source_file": "N3/N3-2011-07/N3-2011-07-答案.pdf",
+    "output_file": "extracted_text/N3/2011/2011.07_N3-2011-07-答案.txt",
+    "method": "ocr",
+    "char_count": 20460,
+    "extracted_at": "2026-05-03T02:44:11.386345"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N3/N3-2011-12/N3-2011-12-真题.pdf",
+    "output_file": "extracted_text/N3/2011/2011.12_N3-2011-12-真题.txt",
+    "method": "ocr",
+    "char_count": 69733,
+    "extracted_at": "2026-05-03T02:44:39.559296"
+  },
+  {
+    "level": "N3",
+    "year": 2011,
+    "month": 12,
+    "source_file": "N3/N3-2011-12/N3-2011-12-答案.pdf",
+    "output_file": "extracted_text/N3/2011/2011.12_N3-2011-12-答案.txt",
+    "method": "ocr",
+    "char_count": 18434,
+    "extracted_at": "2026-05-03T02:44:56.075254"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N3/N3-2012-07/N3-2012-07-真题.pdf",
+    "output_file": "extracted_text/N3/2012/2012.07_N3-2012-07-真题.txt",
+    "method": "ocr",
+    "char_count": 67552,
+    "extracted_at": "2026-05-03T02:45:22.890848"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": 7,
+    "source_file": "N3/N3-2012-07/N3-2012-07-答案.pdf",
+    "output_file": "extracted_text/N3/2012/2012.07_N3-2012-07-答案.txt",
+    "method": "ocr",
+    "char_count": 21932,
+    "extracted_at": "2026-05-03T02:45:41.513569"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N3/N3-2012-12/N3-2012-12-真题.pdf",
+    "output_file": "extracted_text/N3/2012/2012.12_N3-2012-12-真题.txt",
+    "method": "ocr",
+    "char_count": 68456,
+    "extracted_at": "2026-05-03T02:46:08.758792"
+  },
+  {
+    "level": "N3",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N3/N3-2012-12/N3-2012-12-答案.pdf",
+    "output_file": "extracted_text/N3/2012/2012.12_N3-2012-12-答案.txt",
+    "method": "ocr",
+    "char_count": 21562,
+    "extracted_at": "2026-05-03T02:46:27.662939"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N3/N3-2013-07/N3-2013-07-真题.pdf",
+    "output_file": "extracted_text/N3/2013/2013.07_N3-2013-07-真题.txt",
+    "method": "ocr",
+    "char_count": 66913,
+    "extracted_at": "2026-05-03T02:46:54.407785"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N3/N3-2013-07/N3-2013-07-答案.pdf",
+    "output_file": "extracted_text/N3/2013/2013.07_N3-2013-07-答案.txt",
+    "method": "ocr",
+    "char_count": 21802,
+    "extracted_at": "2026-05-03T02:47:13.265553"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N3/N3-2013-12/N3-2013-12-真题.pdf",
+    "output_file": "extracted_text/N3/2013/2013.12_N3-2013-12-真题.txt",
+    "method": "ocr",
+    "char_count": 66603,
+    "extracted_at": "2026-05-03T02:47:40.815122"
+  },
+  {
+    "level": "N3",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N3/N3-2013-12/N3-2013-12-答案.pdf",
+    "output_file": "extracted_text/N3/2013/2013.12_N3-2013-12-答案.txt",
+    "method": "ocr",
+    "char_count": 21709,
+    "extracted_at": "2026-05-03T02:47:59.386175"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N3/N3-2014-07/N3-2014-07-真题.pdf",
+    "output_file": "extracted_text/N3/2014/2014.07_N3-2014-07-真题.txt",
+    "method": "ocr",
+    "char_count": 63575,
+    "extracted_at": "2026-05-03T02:48:26.748973"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N3/N3-2014-07/N3-2014-07-答案.pdf",
+    "output_file": "extracted_text/N3/2014/2014.07_N3-2014-07-答案.txt",
+    "method": "ocr",
+    "char_count": 20913,
+    "extracted_at": "2026-05-03T02:48:45.429637"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N3/N3-2014-12/N3-2014-12-真题.pdf",
+    "output_file": "extracted_text/N3/2014/2014.12_N3-2014-12-真题.txt",
+    "method": "ocr",
+    "char_count": 63227,
+    "extracted_at": "2026-05-03T02:49:13.485483"
+  },
+  {
+    "level": "N3",
+    "year": 2014,
+    "month": 12,
+    "source_file": "N3/N3-2014-12/N3-2014-12-答案.pdf",
+    "output_file": "extracted_text/N3/2014/2014.12_N3-2014-12-答案.txt",
+    "method": "ocr",
+    "char_count": 20808,
+    "extracted_at": "2026-05-03T02:49:33.202822"
+  },
+  {
+    "level": "N3",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N3/N3-2015-12/N3-2015-12-真题.pdf",
+    "output_file": "extracted_text/N3/2015/2015.12_N3-2015-12-真题.txt",
+    "method": "ocr",
+    "char_count": 62993,
+    "extracted_at": "2026-05-03T02:50:01.460196"
+  },
+  {
+    "level": "N3",
+    "year": 2015,
+    "month": 12,
+    "source_file": "N3/N3-2015-12/N3-2015-12-答案.pdf",
+    "output_file": "extracted_text/N3/2015/2015.12_N3-2015-12-答案.txt",
+    "method": "ocr",
+    "char_count": 22449,
+    "extracted_at": "2026-05-03T02:50:22.431253"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N3/N3-2016-07/N3-2016-07-真题.pdf",
+    "output_file": "extracted_text/N3/2016/2016.07_N3-2016-07-真题.txt",
+    "method": "ocr",
+    "char_count": 71415,
+    "extracted_at": "2026-05-03T02:50:51.586977"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": 7,
+    "source_file": "N3/N3-2016-07/N3-2016-07-答案.pdf",
+    "output_file": "extracted_text/N3/2016/2016.07_N3-2016-07-答案.txt",
+    "method": "ocr",
+    "char_count": 22224,
+    "extracted_at": "2026-05-03T02:51:11.582856"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N3/N3-2016-12/N3-2016-12-真题.pdf",
+    "output_file": "extracted_text/N3/2016/2016.12_N3-2016-12-真题.txt",
+    "method": "ocr",
+    "char_count": 62821,
+    "extracted_at": "2026-05-03T02:51:38.913785"
+  },
+  {
+    "level": "N3",
+    "year": 2016,
+    "month": 12,
+    "source_file": "N3/N3-2016-12/N3-2016-12-答案.pdf",
+    "output_file": "extracted_text/N3/2016/2016.12_N3-2016-12-答案.txt",
+    "method": "ocr",
+    "char_count": 22831,
+    "extracted_at": "2026-05-03T02:51:59.205238"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N3/N3-2017-07/N3-2017-07-真题.pdf",
+    "output_file": "extracted_text/N3/2017/2017.07_N3-2017-07-真题.txt",
+    "method": "ocr",
+    "char_count": 67334,
+    "extracted_at": "2026-05-03T02:52:27.169990"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N3/N3-2017-07/N3-2017-07-答案.pdf",
+    "output_file": "extracted_text/N3/2017/2017.07_N3-2017-07-答案.txt",
+    "method": "ocr",
+    "char_count": 22165,
+    "extracted_at": "2026-05-03T02:52:47.072369"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N3/N3-2017-12/N3-2017-12-真题.pdf",
+    "output_file": "extracted_text/N3/2017/2017.12_N3-2017-12-真题.txt",
+    "method": "ocr",
+    "char_count": 65223,
+    "extracted_at": "2026-05-03T02:53:12.967373"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 12,
+    "source_file": "N3/N3-2017-12/N3-2017-12-答案.pdf",
+    "output_file": "extracted_text/N3/2017/2017.12_N3-2017-12-答案.txt",
+    "method": "ocr",
+    "char_count": 20939,
+    "extracted_at": "2026-05-03T02:53:32.059694"
+  },
+  {
+    "level": "N3",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N3真题/N3-2017.7真题.pdf",
+    "output_file": "extracted_text/N3/2017/2017.07_N3-2017.7真题.txt",
+    "method": "ocr",
+    "char_count": 14689,
+    "extracted_at": "2026-05-03T02:53:47.518356"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N3/N3-2018-07/N3-2018-07-真题.pdf",
+    "output_file": "extracted_text/N3/2018/2018.07_N3-2018-07-真题.txt",
+    "method": "ocr",
+    "char_count": 587,
+    "extracted_at": "2026-05-03T02:53:53.259146"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 7,
+    "source_file": "N3/N3-2018-07/N3-2018-07-答案.pdf",
+    "output_file": "extracted_text/N3/2018/2018.07_N3-2018-07-答案.txt",
+    "method": "ocr",
+    "char_count": 26236,
+    "extracted_at": "2026-05-03T02:54:12.682331"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N3/N3-2018-12/N3-2018-12-真题.pdf",
+    "output_file": "extracted_text/N3/2018/2018.12_N3-2018-12-真题.txt",
+    "method": "ocr",
+    "char_count": 14463,
+    "extracted_at": "2026-05-03T02:54:26.806412"
+  },
+  {
+    "level": "N3",
+    "year": 2018,
+    "month": 12,
+    "source_file": "N3/N3-2018-12/N3-2018-12-答案.pdf",
+    "output_file": "extracted_text/N3/2018/2018.12_N3-2018-12-答案.txt",
+    "method": "ocr",
+    "char_count": 20890,
+    "extracted_at": "2026-05-03T02:54:44.282848"
+  },
+  {
+    "level": "N3",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N3/N3-2019-07/N3-2019-07-真题.pdf",
+    "output_file": "extracted_text/N3/2019/2019.07_N3-2019-07-真题.txt",
+    "method": "ocr",
+    "char_count": 15783,
+    "extracted_at": "2026-05-03T02:54:58.639407"
+  },
+  {
+    "level": "N3",
+    "year": 2019,
+    "month": 7,
+    "source_file": "N3/N3-2019-07/N3-2019-07-答案.pdf",
+    "output_file": "extracted_text/N3/2019/2019.07_N3-2019-07-答案.txt",
+    "method": "ocr",
+    "char_count": 19471,
+    "extracted_at": "2026-05-03T02:55:16.099088"
+  },
+  {
+    "level": "N3",
+    "year": 2007,
+    "month": null,
+    "source_file": "N3/2007/听力原文以及答案.pdf",
+    "output_file": "extracted_text/N3/2007/2007_听力原文以及答案.txt",
+    "method": "text",
+    "char_count": 5896,
+    "extracted_at": "2026-05-03T02:55:16.116386"
+  },
+  {
+    "level": "N3",
+    "year": 2008,
+    "month": null,
+    "source_file": "N3/2008/2008年真题加答案/真题答案3.pdf",
+    "output_file": "extracted_text/N3/2008/2008_真题答案3.txt",
+    "method": "ocr",
+    "char_count": 750,
+    "extracted_at": "2026-05-03T02:55:17.107501"
+  },
+  {
+    "level": "N4",
+    "year": 2000,
+    "month": null,
+    "source_file": "N4/2000/2000年日本语能力考试4级真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N4/2000/2000_2000年日本语能力考试4级真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 10813,
+    "extracted_at": "2026-05-03T02:55:17.126746"
+  },
+  {
+    "level": "N4",
+    "year": 2001,
+    "month": null,
+    "source_file": "N4/2001/2001年日本语能力考试4级真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N4/2001/2001_2001年日本语能力考试4级真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 13298,
+    "extracted_at": "2026-05-03T02:55:17.148668"
+  },
+  {
+    "level": "N4",
+    "year": 2002,
+    "month": null,
+    "source_file": "N4/2002/2002年日本语能力考试4级真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N4/2002/2002_2002年日本语能力考试4级真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 11619,
+    "extracted_at": "2026-05-03T02:55:17.169263"
+  },
+  {
+    "level": "N4",
+    "year": 2003,
+    "month": null,
+    "source_file": "N4/2003/2003年日本语能力考试4级真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N4/2003/2003_2003年日本语能力考试4级真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 9827,
+    "extracted_at": "2026-05-03T02:55:17.188540"
+  },
+  {
+    "level": "N4",
+    "year": 2004,
+    "month": null,
+    "source_file": "N4/2004/2004年日本语能力考试4级真题+答案.pdf",
+    "output_file": "extracted_text/N4/2004/2004_2004年日本语能力考试4级真题+答案.txt",
+    "method": "text",
+    "char_count": 8431,
+    "extracted_at": "2026-05-03T02:55:17.206574"
+  },
+  {
+    "level": "N4",
+    "year": 2005,
+    "month": null,
+    "source_file": "N4/2005/2005年日语能力考试四级真题+答案+听力原文.pdf",
+    "output_file": "extracted_text/N4/2005/2005_2005年日语能力考试四级真题+答案+听力原文.txt",
+    "method": "text",
+    "char_count": 17303,
+    "extracted_at": "2026-05-03T02:55:17.233535"
+  },
+  {
+    "level": "N4",
+    "year": 2006,
+    "month": null,
+    "source_file": "N4/2006/2006年日语能力考试四级真题+答案.pdf",
+    "output_file": "extracted_text/N4/2006/2006_2006年日语能力考试四级真题+答案.txt",
+    "method": "text",
+    "char_count": 15981,
+    "extracted_at": "2026-05-03T02:55:17.270440"
+  },
+  {
+    "level": "N4",
+    "year": 2007,
+    "month": null,
+    "source_file": "N4/2007/2007年日语能力考试四级真题+答案.pdf.pdf",
+    "output_file": "extracted_text/N4/2007/2007_2007年日语能力考试四级真题+答案.pdf.txt",
+    "method": "text",
+    "char_count": 16814,
+    "extracted_at": "2026-05-03T02:55:17.301278"
+  },
+  {
+    "level": "N4",
+    "year": 2009,
+    "month": null,
+    "source_file": "N4/2009/2009年日语能力考试四级真题及答案.pdf",
+    "output_file": "extracted_text/N4/2009/2009_2009年日语能力考试四级真题及答案.txt",
+    "method": "ocr",
+    "char_count": 7623,
+    "extracted_at": "2026-05-03T02:55:28.765143"
+  },
+  {
+    "level": "N4",
+    "year": 2011,
+    "month": null,
+    "source_file": "N4/N4-2010-2014年-高清打印版/2010-2011年.pdf",
+    "output_file": "extracted_text/N4/2011/2011_2010-2011年.txt",
+    "method": "ocr",
+    "char_count": 52020,
+    "extracted_at": "2026-05-03T02:55:51.805550"
+  },
+  {
+    "level": "N4",
+    "year": 2011,
+    "month": null,
+    "source_file": "N4真题/2010-2011年N4真题.pdf",
+    "output_file": "extracted_text/N4/2011/2011_2010-2011年N4真题.txt",
+    "method": "ocr",
+    "char_count": 52045,
+    "extracted_at": "2026-05-03T02:56:14.908072"
+  },
+  {
+    "level": "N4",
+    "year": 2012,
+    "month": null,
+    "source_file": "N4/N4-2010-2014年-高清打印版/2012年.pdf",
+    "output_file": "extracted_text/N4/2012/2012_2012年.txt",
+    "method": "ocr",
+    "char_count": 49983,
+    "extracted_at": "2026-05-03T02:56:37.546271"
+  },
+  {
+    "level": "N4",
+    "year": 2012,
+    "month": null,
+    "source_file": "N4真题/2012年真题-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2012/2012_2012年真题-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 49983,
+    "extracted_at": "2026-05-03T02:57:00.203253"
+  },
+  {
+    "level": "N4",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N4/N4-2010-2014年-高清打印版/2013年12月.pdf",
+    "output_file": "extracted_text/N4/2013/2013.12_2013年12月.txt",
+    "method": "ocr",
+    "char_count": 49606,
+    "extracted_at": "2026-05-03T02:57:25.441767"
+  },
+  {
+    "level": "N4",
+    "year": 2013,
+    "month": 12,
+    "source_file": "N4真题/2013年12月真题-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2013/2013.12_2013年12月真题-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 49606,
+    "extracted_at": "2026-05-03T02:57:50.659878"
+  },
+  {
+    "level": "N4",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N4/N4-2010-2014年-高清打印版/2013年7月.pdf",
+    "output_file": "extracted_text/N4/2013/2013.07_2013年7月.txt",
+    "method": "ocr",
+    "char_count": 51213,
+    "extracted_at": "2026-05-03T02:58:13.603009"
+  },
+  {
+    "level": "N4",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N4真题/2013年7月真题-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2013/2013.07_2013年7月真题-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 51213,
+    "extracted_at": "2026-05-03T02:58:36.579670"
+  },
+  {
+    "level": "N4",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N4/N4-2010-2014年-高清打印版/2014年7月.pdf",
+    "output_file": "extracted_text/N4/2014/2014.07_2014年7月.txt",
+    "method": "ocr",
+    "char_count": 53853,
+    "extracted_at": "2026-05-03T02:59:00.314689"
+  },
+  {
+    "level": "N4",
+    "year": 2014,
+    "month": 7,
+    "source_file": "N4真题/2014年7月真题-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2014/2014.07_2014年7月真题-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 52973,
+    "extracted_at": "2026-05-03T02:59:24.480641"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N4真题/2021年12月N4真题.pdf",
+    "output_file": "extracted_text/N4/2021/2021.12_2021年12月N4真题.txt",
+    "method": "ocr",
+    "char_count": 10383,
+    "extracted_at": "2026-05-03T02:59:46.528122"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N4真题/2021年12月N4答案.pdf",
+    "output_file": "extracted_text/N4/2021/2021.12_2021年12月N4答案.txt",
+    "method": "ocr",
+    "char_count": 330,
+    "extracted_at": "2026-05-03T02:59:48.495690"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 7,
+    "source_file": "N4真题/2021年7月N4真题（含答案）.pdf",
+    "output_file": "extracted_text/N4/2021/2021.07_2021年7月N4真题（含答案）.txt",
+    "method": "ocr",
+    "char_count": 12658,
+    "extracted_at": "2026-05-03T03:00:18.773261"
+  },
+  {
+    "level": "N4",
+    "year": 2023,
+    "month": 12,
+    "source_file": "N4真题/2023年12月N4答案（含听力原文）.pdf",
+    "output_file": "extracted_text/N4/2023/2023.12_2023年12月N4答案（含听力原文）.txt",
+    "method": "text",
+    "char_count": 6965,
+    "extracted_at": "2026-05-03T03:00:18.798966"
+  },
+  {
+    "level": "N4",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N4真题/2023年7月日语N4答案及解析（含听力原文）.pdf",
+    "output_file": "extracted_text/N4/2023/2023.07_2023年7月日语N4答案及解析（含听力原文）.txt",
+    "method": "text",
+    "char_count": 6321,
+    "extracted_at": "2026-05-03T03:00:18.815991"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N4/2021年12月/Answers to N4 test T12-2021.pdf",
+    "output_file": "extracted_text/N4/2021/2021.12_Answers to N4 test T12-2021.txt",
+    "method": "text",
+    "char_count": 2071,
+    "extracted_at": "2026-05-03T03:00:18.847390"
+  },
+  {
+    "level": "N4",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N4/2023年7月/Answers to N4 test T7-2023.pdf",
+    "output_file": "extracted_text/N4/2023/2023.07_Answers to N4 test T7-2023.txt",
+    "method": "text",
+    "char_count": 1756,
+    "extracted_at": "2026-05-03T03:00:18.869081"
+  },
+  {
+    "level": "N4",
+    "year": 2022,
+    "month": 12,
+    "source_file": "N4/2022年12月/Detailed answers N4 T12-2022.pdf",
+    "output_file": "extracted_text/N4/2022/2022.12_Detailed answers N4 T12-2022.txt",
+    "method": "text",
+    "char_count": 1420,
+    "extracted_at": "2026-05-03T03:00:18.893708"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N4/2021年12月/Listening Script N4 T12-2021.pdf",
+    "output_file": "extracted_text/N4/2021/2021.12_Listening Script N4 T12-2021.txt",
+    "method": "text",
+    "char_count": 4570,
+    "extracted_at": "2026-05-03T03:00:18.926384"
+  },
+  {
+    "level": "N4",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N4/2021年12月/N4 Test T12-2021.pdf",
+    "output_file": "extracted_text/N4/2021/2021.12_N4 Test T12-2021.txt",
+    "method": "ocr",
+    "char_count": 9364,
+    "extracted_at": "2026-05-03T03:00:39.207397"
+  },
+  {
+    "level": "N4",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N4/2023年7月/N4 Test T7-2023.pdf",
+    "output_file": "extracted_text/N4/2023/2023.07_N4 Test T7-2023.txt",
+    "method": "text",
+    "char_count": 12446,
+    "extracted_at": "2026-05-03T03:00:39.295605"
+  },
+  {
+    "level": "N4",
+    "year": 2018,
+    "month": null,
+    "source_file": "N4真题/N4-2018年-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2018/2018_N4-2018年-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 53379,
+    "extracted_at": "2026-05-03T03:01:04.138918"
+  },
+  {
+    "level": "N4",
+    "year": 2018,
+    "month": null,
+    "source_file": "N4/2018 年/N4-2018年-高清打印版.pdf",
+    "output_file": "extracted_text/N4/2018/2018_N4-2018年-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 54959,
+    "extracted_at": "2026-05-03T03:01:29.147818"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": null,
+    "source_file": "N4/N4-2017年7月/N4 2017.7真题/N4G.pdf",
+    "output_file": "extracted_text/N4/2017/2017_N4G.txt",
+    "method": "ocr",
+    "char_count": 4390,
+    "extracted_at": "2026-05-03T03:01:35.297214"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": null,
+    "source_file": "N4/N4-2017年7月/N4 2017.7真题/N4L.pdf",
+    "output_file": "extracted_text/N4/2017/2017_N4L.txt",
+    "method": "ocr",
+    "char_count": 2977,
+    "extracted_at": "2026-05-03T03:01:44.570039"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": null,
+    "source_file": "N4/N4-2017年7月/N4 2017.7真题/N4R.pdf",
+    "output_file": "extracted_text/N4/2017/2017_N4R.txt",
+    "method": "ocr",
+    "char_count": 3110,
+    "extracted_at": "2026-05-03T03:01:48.894354"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": null,
+    "source_file": "N4/N4-2017年7月/N4 2017.7真题/N4V.pdf",
+    "output_file": "extracted_text/N4/2017/2017_N4V.txt",
+    "method": "text",
+    "char_count": 279,
+    "extracted_at": "2026-05-03T03:01:48.907997"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N4/N4-2017年7月/N4听力原文.pdf",
+    "output_file": "extracted_text/N4/2017/2017.07_N4听力原文.txt",
+    "method": "text",
+    "char_count": 8454,
+    "extracted_at": "2026-05-03T03:01:48.944195"
+  },
+  {
+    "level": "N4",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N4/N4-2017年7月/N4答案.pdf",
+    "output_file": "extracted_text/N4/2017/2017.07_N4答案.txt",
+    "method": "text",
+    "char_count": 649,
+    "extracted_at": "2026-05-03T03:01:48.950462"
+  },
+  {
+    "level": "N4",
+    "year": 1999,
+    "month": null,
+    "source_file": "N4/日语能力考试1991～1999年试题集4级.pdf",
+    "output_file": "extracted_text/N4/1999/1999_日语能力考试1991～1999年试题集4级.txt",
+    "method": "ocr",
+    "char_count": 263105,
+    "extracted_at": "2026-05-03T03:06:08.302223"
+  },
+  {
+    "level": "N5",
+    "year": 2011,
+    "month": null,
+    "source_file": "N5真题/2010-2011年N5真题+答案+解析+听力原文.pdf",
+    "output_file": "extracted_text/N5/2011/2011_2010-2011年N5真题+答案+解析+听力原文.txt",
+    "method": "ocr",
+    "char_count": 23435,
+    "extracted_at": "2026-05-03T03:06:30.476995"
+  },
+  {
+    "level": "N5",
+    "year": 2016,
+    "month": null,
+    "source_file": "N5真题/2016年N5真题.pdf",
+    "output_file": "extracted_text/N5/2016/2016_2016年N5真题.txt",
+    "method": "ocr",
+    "char_count": 5893,
+    "extracted_at": "2026-05-03T03:06:42.439462"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N5真题/2017年7月N5真题.pdf",
+    "output_file": "extracted_text/N5/2017/2017.07_2017年7月N5真题.txt",
+    "method": "text",
+    "char_count": 4128,
+    "extracted_at": "2026-05-03T03:06:42.470055"
+  },
+  {
+    "level": "N5",
+    "year": 2021,
+    "month": 12,
+    "source_file": "N5真题/2021年12月N5真题【微信公众号：手可摘星辰在努力】.pdf",
+    "output_file": "extracted_text/N5/2021/2021.12_2021年12月N5真题【微信公众号：手可摘星辰在努力】.txt",
+    "method": "ocr",
+    "char_count": 7096,
+    "extracted_at": "2026-05-03T03:07:02.300581"
+  },
+  {
+    "level": "N5",
+    "year": 2023,
+    "month": 7,
+    "source_file": "N5真题/2023年7月N5答案及解析（含听力原文）.pdf",
+    "output_file": "extracted_text/N5/2023/2023.07_2023年7月N5答案及解析（含听力原文）.txt",
+    "method": "text",
+    "char_count": 4138,
+    "extracted_at": "2026-05-03T03:07:02.315457"
+  },
+  {
+    "level": "N5",
+    "year": 2011,
+    "month": null,
+    "source_file": "N5/2010-11/N5-2010-2011年-真题+解析+听力原文-高清打印版..pdf",
+    "output_file": "extracted_text/N5/2011/2011_N5-2010-2011年-真题+解析+听力原文-高清打印版..txt",
+    "method": "ocr",
+    "char_count": 23462,
+    "extracted_at": "2026-05-03T03:07:24.433968"
+  },
+  {
+    "level": "N5",
+    "year": 2012,
+    "month": 12,
+    "source_file": "N5真题/N5-2012年12月-真题+解析+听力原文-高清打印版..pdf",
+    "output_file": "extracted_text/N5/2012/2012.12_N5-2012年12月-真题+解析+听力原文-高清打印版..txt",
+    "method": "ocr",
+    "char_count": 24102,
+    "extracted_at": "2026-05-03T03:07:47.941482"
+  },
+  {
+    "level": "N5",
+    "year": 2013,
+    "month": 7,
+    "source_file": "N5真题/N5-2013年7月-真题+解析+听力原文-高清打印版..pdf",
+    "output_file": "extracted_text/N5/2013/2013.07_N5-2013年7月-真题+解析+听力原文-高清打印版..txt",
+    "method": "ocr",
+    "char_count": 26927,
+    "extracted_at": "2026-05-03T03:08:12.268312"
+  },
+  {
+    "level": "N5",
+    "year": 2018,
+    "month": null,
+    "source_file": "N5真题/N5-2018年-真题+解析+听力原文-高清打印版.pdf",
+    "output_file": "extracted_text/N5/2018/2018_N5-2018年-真题+解析+听力原文-高清打印版.txt",
+    "method": "ocr",
+    "char_count": 29835,
+    "extracted_at": "2026-05-03T03:08:40.393317"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N5/2017/N5真题2017.7/N5G.pdf",
+    "output_file": "extracted_text/N5/2017/2017.07_N5G.txt",
+    "method": "ocr",
+    "char_count": 4503,
+    "extracted_at": "2026-05-03T03:08:46.439017"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N5/2017/N5真题2017.7/N5L.pdf",
+    "output_file": "extracted_text/N5/2017/2017.07_N5L.txt",
+    "method": "ocr",
+    "char_count": 2839,
+    "extracted_at": "2026-05-03T03:08:56.629423"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N5/2017/N5真题2017.7/N5R.pdf",
+    "output_file": "extracted_text/N5/2017/2017.07_N5R.txt",
+    "method": "ocr",
+    "char_count": 3104,
+    "extracted_at": "2026-05-03T03:09:02.984312"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": 7,
+    "source_file": "N5/2017/N5真题2017.7/N5V.pdf",
+    "output_file": "extracted_text/N5/2017/2017.07_N5V.txt",
+    "method": "ocr",
+    "char_count": 3826,
+    "extracted_at": "2026-05-03T03:09:09.804179"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": null,
+    "source_file": "N5/2017/N5听力原文.pdf",
+    "output_file": "extracted_text/N5/2017/2017_N5听力原文.txt",
+    "method": "text",
+    "char_count": 5991,
+    "extracted_at": "2026-05-03T03:09:09.838046"
+  },
+  {
+    "level": "N5",
+    "year": 2017,
+    "month": null,
+    "source_file": "N5/2017/N5答案.pdf",
+    "output_file": "extracted_text/N5/2017/2017_N5答案.txt",
+    "method": "text",
+    "char_count": 609,
+    "extracted_at": "2026-05-03T03:09:09.844978"
+  },
+  {
+    "level": "N5",
+    "year": 2021,
+    "month": null,
+    "source_file": "N5/2021/Script Nghe N5 T12-2021 Mark.pdf",
+    "output_file": "extracted_text/N5/2021/2021_Script Nghe N5 T12-2021 Mark.txt",
+    "method": "text",
+    "char_count": 2737,
+    "extracted_at": "2026-05-03T03:09:09.875650"
+  },
+  {
+    "level": "N5",
+    "year": 2021,
+    "month": null,
+    "source_file": "N5/2021/Đáp án đề N5 T12-2021 Mark.pdf",
+    "output_file": "extracted_text/N5/2021/2021_Đáp án đề N5 T12-2021 Mark.txt",
+    "method": "text",
+    "char_count": 1393,
+    "extracted_at": "2026-05-03T03:09:09.900187"
+  },
+  {
+    "level": "N5",
+    "year": 2021,
+    "month": null,
+    "source_file": "N5/2021/Đề N5 T12-2021 Mark.pdf",
+    "output_file": "extracted_text/N5/2021/2021_Đề N5 T12-2021 Mark.txt",
+    "method": "ocr",
+    "char_count": 7357,
+    "extracted_at": "2026-05-03T03:09:26.314182"
+  }
+]

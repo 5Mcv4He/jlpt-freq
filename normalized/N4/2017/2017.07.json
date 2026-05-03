@@ -1,0 +1,88 @@
+{
+  "level": "N4",
+  "year": 2017,
+  "month": 7,
+  "files": [
+    {
+      "source": "N4/N4-2017年7月/N4听力原文.pdf",
+      "method": "text",
+      "char_count": 8454,
+      "labels": [
+        "listening"
+      ],
+      "sections_found": [
+        "聴解"
+      ],
+      "has_answers": false
+    },
+    {
+      "source": "N4/N4-2017年7月/N4答案.pdf",
+      "method": "text",
+      "char_count": 649,
+      "labels": [
+        "answers"
+      ],
+      "sections_found": [],
+      "has_answers": true
+    }
+  ],
+  "exam_sections": {
+    "聴解": "65\n聴解スクリプト"
+  },
+  "answers": {
+    "__flat__": {
+      "1": [
+        4,
+        1,
+        4,
+        3,
+        4,
+        3,
+        2,
+        2,
+        1
+      ],
+      "2": [
+        3,
+        4,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "3": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "4": [
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "5": [
+        2,
+        4,
+        4,
+        1
+      ],
+      "6": [
+        3,
+        2
+      ]
+    }
+  },
+  "listening_script": "",
+  "explanations": ""
+}

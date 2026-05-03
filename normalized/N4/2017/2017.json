@@ -1,0 +1,64 @@
+{
+  "level": "N4",
+  "year": 2017,
+  "month": null,
+  "files": [
+    {
+      "source": "N4/N4-2017年7月/N4 2017.7真题/N4G.pdf",
+      "method": "ocr",
+      "char_count": 4390,
+      "labels": [
+        "exam"
+      ],
+      "sections_found": [
+        "文法"
+      ],
+      "has_answers": true
+    },
+    {
+      "source": "N4/N4-2017年7月/N4 2017.7真题/N4L.pdf",
+      "method": "ocr",
+      "char_count": 2977,
+      "labels": [
+        "exam"
+      ],
+      "sections_found": [
+        "聴解"
+      ],
+      "has_answers": false
+    },
+    {
+      "source": "N4/N4-2017年7月/N4 2017.7真题/N4R.pdf",
+      "method": "ocr",
+      "char_count": 3110,
+      "labels": [
+        "exam"
+      ],
+      "sections_found": [
+        "読解"
+      ],
+      "has_answers": false
+    },
+    {
+      "source": "N4/N4-2017年7月/N4 2017.7真题/N4V.pdf",
+      "method": "text",
+      "char_count": 279,
+      "labels": [
+        "exam"
+      ],
+      "sections_found": [
+        "文字・語彙"
+      ],
+      "has_answers": false
+    }
+  ],
+  "exam_sections": {
+    "文法": "はる         =\n注意\nNotes\nし けん  はEじ              ー    もんだいよう L     あ                、\n1. 試験が始まるまで、この問題用紙を開けないでください。\nDo not open this question booklet until the test begins.\n=      も んだい *よう し        も          褒      本\n2. この問題用紙を持って帰ることはできません。\nDo not take this question baoklet with you after the test.\nじゅけんばん こう    な まえ    した    らん  _    じゅけん0ょ3   おな     。 。 か\n3. 受験番号と名前を下の欄に、受験時と同じように書いて\n《 だ普MWM\nWrite your examinee registration number and name clearly in each box below as\nwritten on Youlr test youcher.\n-。 も4んだいよょう し      ぜん ぶ        。 。\n4. この問題用紙は、全部で15ベページあります。\nThis question booklet has 15 pages.\nもんだい     かいとうばルルこう\n5. 問題には",
+    "聴解": "もんだい 4\nもんだい 4 では、えなどが ありません。まず ぶんを 聞いて ください。\nそれから、そのへんじを 聞いて、 1から3の 中から、いちばん いい ものを\nーつ えらんで ください。\n且\n解",
+    "読解": "あおぞら一日スポーツ教室\n5 月29日 (日) 10:00て17:00\n場所 あおぞら運動場\n「あおぞら一日スポーツ教室】 では、いろいろなスポーツのルールや、\nやり方を先生が教えます。みんなでスポーツを楽しみましょう。\n| | スポーツ | 時 回 | 場 所 | お人金|\n②                  たい。 いく 。 かん\n※注意 自転車を借りる人は200円かかります。\n①ジョギング、自転車、水泳\n好きな時間に始めることができます。\n②サッカー、バパバスケットボール\n午前 : ルールや、やり方を先生が教えます。\nだい       たいいて か上ん\nサッカーは第 2運動場、ババスケットボールは体育館に、10:00\nまでに来てください。\n午後 : グループで吉合をします。\n受付に13:00までに来てください。\n初めてサッカーやバスケットボールをする人は、ぜけひ午前の\n教室から来てください。\nあおぞら運動場\n電話:012-345-6789",
+    "文字・語彙": "13\n文\n字\n・\n語\n彙\n9"
+  },
+  "answers": {},
+  "listening_script": "",
+  "explanations": ""
+}
